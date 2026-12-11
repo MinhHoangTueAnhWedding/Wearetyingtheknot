@@ -1,0 +1,1601 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minh Hoàng &amp; Tuệ Anh · Một chuyện cổ tích</title>
+<meta name="description" content="Trân trọng kính mời quý khách đến dự lễ thành hôn của Minh Hoàng &amp; Tuệ Anh · 03.01.2027 · Trống Đồng Palace, Hà Nội">
+<meta property="og:title" content="Minh Hoàng &amp; Tuệ Anh · Một chuyện cổ tích">
+<meta property="og:description" content="Lễ thành hôn · Chủ nhật 03.01.2027 · Trống Đồng Palace, Hà Nội">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Unicase:wght@300;400;500&amp;family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&amp;family=Playfair+Display:ital,wght@0,400;0,500;1,400&amp;display=swap">
+<style>
+body{margin:0;background:#FBF6F1}
+*{box-sizing:border-box}
+a{color:#B5474C}a:hover{color:#4A1E22}
+::selection{background:#B4636A;color:#FFFFFF}
+.uc{font-family:'Cormorant Unicase','Cormorant Garamond',Georgia,serif}
+.amp{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:400}
+.fam-l,.fam-r{container-type:inline-size}
+.fullname{font-family:'Playfair Display',Georgia,'Times New Roman',serif;font-weight:400;font-size:min(30px,7.4cqw);line-height:1.2;letter-spacing:.01em;white-space:nowrap;color:#4A1E22;margin:0}
+
+/* ---------- keyframes ---------- */
+@keyframes kb{0%{transform:scale(1.04)}100%{transform:scale(1.16) translate(-1%,-2%)}}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@keyframes sway{0%,100%{transform:rotate(-1.6deg)}50%{transform:rotate(1.6deg)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes rise{from{opacity:0;transform:translateY(70px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes chUp{from{opacity:0;transform:translateY(110%) rotate(6deg)}to{opacity:1;transform:none}}
+@keyframes cardIn{from{opacity:0;transform:translateY(80px) scale(.92);clip-path:inset(30% 0 0 0 round 300px 300px 0 0)}to{opacity:1;transform:none;clip-path:inset(0 0 0 0 round 0)}}
+@keyframes doorL{0%,52%{transform:rotateY(0)}100%{transform:rotateY(-108deg)}}
+@keyframes doorR{0%,52%{transform:rotateY(0)}100%{transform:rotateY(108deg)}}
+@keyframes doorsOut{0%,86%{opacity:1}100%{opacity:0;visibility:hidden}}
+@keyframes seal{0%{opacity:0;transform:translate(-50%,-50%) scale(.35) rotate(-25deg)}16%{opacity:1;transform:translate(-50%,-50%) scale(1.06) rotate(3deg)}24%{transform:translate(-50%,-50%) scale(1) rotate(0)}50%{opacity:1;transform:translate(-50%,-50%) scale(1)}66%{opacity:0;transform:translate(-50%,-50%) scale(1.45)}100%{opacity:0;transform:translate(-50%,-50%) scale(1.45)}}
+@keyframes sealGlow{0%,100%{opacity:.35;transform:scale(.9)}50%{opacity:.85;transform:scale(1.12)}}
+@keyframes monoIn{0%{opacity:0;letter-spacing:.6em;filter:blur(6px)}100%{opacity:1;letter-spacing:.04em;filter:none}}
+@keyframes bowDrop{0%{opacity:0;transform:translateY(-30px) rotate(-12deg)}60%{opacity:1;transform:translateY(4px) rotate(4deg)}100%{opacity:1;transform:none}}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes cue{0%{transform:scaleY(0);transform-origin:top}45%{transform:scaleY(1);transform-origin:top}55%{transform:scaleY(1);transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes lbIn{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:none}}
+
+.kb{animation:kb 20s ease-in-out infinite alternate}
+.floaty{animation:floaty 6s ease-in-out infinite}
+.sway{transform-origin:50% 0;animation:sway 7s ease-in-out infinite}
+.bob{animation:bob .9s ease-in-out infinite}
+.cue-line{animation:cue 2.4s ease-in-out infinite}
+.e1{animation:rise 1.3s .25s cubic-bezier(.16,.8,.2,1) both}
+.e2{animation:rise 1.3s .45s cubic-bezier(.16,.8,.2,1) both}
+.e3{animation:rise 1.3s .65s cubic-bezier(.16,.8,.2,1) both}
+.e4{animation:rise 1.3s .85s cubic-bezier(.16,.8,.2,1) both}
+.e5{animation:rise 1.3s 1.05s cubic-bezier(.16,.8,.2,1) both}
+.h-card{animation:cardIn 2s 1.1s cubic-bezier(.16,.8,.2,1) both}
+.h1{animation:rise 1.2s 1.3s cubic-bezier(.16,.8,.2,1) both}
+.h5{animation:rise 1.2s 2.4s cubic-bezier(.16,.8,.2,1) both}
+.h6{animation:rise 1.2s 2.6s cubic-bezier(.16,.8,.2,1) both}
+.h7{animation:rise 1.2s 2.8s cubic-bezier(.16,.8,.2,1) both}
+.h8{animation:fade 1.2s 3.2s ease both}
+.ln{display:block;overflow:hidden;padding:.06em 0 .1em;white-space:nowrap}
+.ch{display:inline-block;animation:chUp 1.1s cubic-bezier(.16,.8,.2,1) both}
+.amp-in{display:inline-block;animation:rise 1.4s 1.9s cubic-bezier(.16,.8,.2,1) both}
+.dr path,.dr circle{stroke-dasharray:1;stroke-dashoffset:0}
+.dr-auto path,.dr-auto circle{animation:draw 2.4s .9s cubic-bezier(.6,0,.2,1) both}
+.dr-late path{animation:draw 2.2s 2.2s cubic-bezier(.6,0,.2,1) both}
+
+/* ---------- book doors (opening) ---------- */
+.doors{animation:doorsOut 3.4s ease forwards}
+.door-l{transform-origin:0 50%;animation:doorL 3.2s cubic-bezier(.7,0,.25,1) forwards}
+.door-r{transform-origin:100% 50%;animation:doorR 3.2s cubic-bezier(.7,0,.25,1) forwards}
+.door-seal{position:absolute;left:50%;top:50%;width:min(300px,76vw);aspect-ratio:1;animation:seal 3.2s cubic-bezier(.2,.8,.2,1) forwards}
+.seal-glow{position:absolute;inset:-18%;border-radius:50%;background:radial-gradient(circle,rgba(255,236,200,.95) 0%,rgba(244,214,190,.55) 40%,rgba(244,214,190,0) 70%);animation:sealGlow 1.6s ease-in-out infinite}
+.seal-ring{position:absolute;inset:0;width:100%;height:100%;animation:spin 14s linear infinite}
+.seal-core{position:absolute;inset:13%;border-radius:50%;background:radial-gradient(circle at 50% 35%,#FFFDF9,#F6EDE3);border:1px solid #B08A55;box-shadow:inset 0 0 0 6px #FBF6EF,inset 0 0 0 7px rgba(176,138,85,.55),0 24px 50px rgba(110,80,70,.3);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px}
+.seal-bow{position:absolute;top:-15%;left:50%;width:46%;margin-left:-23%;height:auto;filter:saturate(.6) sepia(.12);animation:bowDrop .9s .35s cubic-bezier(.2,.8,.2,1) both}
+.seal-mono{display:flex;flex-direction:column;align-items:center;gap:0;font-weight:400;font-size:min(30px,7.4vw);line-height:1.08;white-space:nowrap;margin-top:8%;color:#4A1E22;animation:monoIn 1s .25s cubic-bezier(.2,.8,.2,1) both}
+.seal-mono .amp{font-size:1em;color:#A1535A}
+.seal-line{width:58%;height:auto;margin-top:4px}
+.seal-date{font-weight:500;font-size:min(13px,3.4vw);letter-spacing:.3em;color:#8A6A3E;animation:fade .8s .7s both}
+
+/* ---------- scroll reveals (only when script is alive) ---------- */
+.rvon [data-rv]{transition:opacity 1.2s cubic-bezier(.16,.8,.2,1),transform 1.5s cubic-bezier(.16,.8,.2,1),filter 1.3s ease,clip-path 1.7s cubic-bezier(.7,0,.2,1)}
+.rvon [data-rv="up"]:not(.in){opacity:0;transform:translateY(70px)}
+.rvon [data-rv="fade"]:not(.in){opacity:0}
+.rvon [data-rv="blur"]:not(.in){opacity:0;filter:blur(14px);transform:scale(1.04)}
+.rvon [data-rv="zoom"]:not(.in){opacity:0;transform:scale(.78)}
+.rvon [data-rv="left"]:not(.in){opacity:0;transform:translateX(-90px)}
+.rvon [data-rv="right"]:not(.in){opacity:0;transform:translateX(90px)}
+.rvon [data-rv="page"]{transform-origin:0 50%}
+.rvon [data-rv="page"]:not(.in){opacity:0;transform:perspective(1600px) rotateY(-34deg) translateX(-30px)}
+.rvon [data-rv="mask"]:not(.in){clip-path:inset(100% 0 0 0)}
+.rvon [data-rv="mask"] img{transition:transform 2s cubic-bezier(.16,.8,.2,1)}
+.rvon [data-rv="mask"]:not(.in) img{transform:scale(1.4)}
+.rvon [data-rv="draw"] path,.rvon [data-rv="draw"] circle{transition:stroke-dashoffset 2.4s cubic-bezier(.6,0,.2,1)}
+.rvon [data-rv="draw"]:not(.in) path,.rvon [data-rv="draw"]:not(.in) circle{stroke-dashoffset:1}
+.rvon [data-rv="lines"]>*{transition:opacity 1.1s cubic-bezier(.16,.8,.2,1),transform 1.3s cubic-bezier(.16,.8,.2,1)}
+.rvon [data-rv="lines"]:not(.in)>*{opacity:0;transform:translateY(40px)}
+[data-rv="lines"]>*:nth-child(2){transition-delay:.12s}
+[data-rv="lines"]>*:nth-child(3){transition-delay:.24s}
+[data-rv="lines"]>*:nth-child(4){transition-delay:.36s}
+[data-rv="lines"]>*:nth-child(5){transition-delay:.48s}
+[data-rv="lines"]>*:nth-child(6){transition-delay:.6s}
+[data-rv="lines"]>*:nth-child(7){transition-delay:.72s}
+[data-rv="lines"]>*:nth-child(8){transition-delay:.84s}
+[data-rv="lines"]>*:nth-child(9){transition-delay:.96s}
+
+/* ---------- pinned story ---------- */
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+.sc{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:40px 90px;padding:120px 48px 60px;opacity:0;visibility:hidden;transition:opacity .8s ease,visibility 0s .8s}
+.sc.on{opacity:1;visibility:visible;transition:opacity .9s ease .15s,visibility 0s}
+.sc .art{flex:0 0 auto;width:min(380px,34vw);aspect-ratio:1;position:relative;opacity:0;transform:scale(.55) rotate(-24deg);transition:transform 1.5s cubic-bezier(.16,.8,.2,1),opacity 1s ease}
+.sc.on .art{opacity:1;transform:none}
+.sc .tx{flex:1 1 380px;max-width:560px;min-width:0;display:flex;flex-direction:column;gap:16px}
+.sc .tx>*{opacity:0;transform:translateY(50px);transition:opacity .9s ease,transform 1.2s cubic-bezier(.16,.8,.2,1)}
+.sc.on .tx>*{opacity:1;transform:none}
+.sc.on .tx>*:nth-child(2){transition-delay:.15s}
+.sc.on .tx>*:nth-child(3){transition-delay:.3s}
+.sc.on .tx>*:nth-child(4){transition-delay:.45s}
+.bgc{position:absolute;inset:0;opacity:0;transition:opacity 1.2s ease}
+@media (min-width:901px){ .sc-rev{flex-direction:row-reverse} }
+.bgc.on{opacity:1}
+.dotn{display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;border:1px solid rgba(176,138,85,.5);color:#8A6A3E;font:400 16px/1 'Cormorant Unicase',serif;transition:all .6s}
+.dotn.on{background:#B5474C;border-color:#B5474C;color:#FFFFFF}
+
+/* ---------- timeline ---------- */
+.tl{position:relative;display:flex;flex-direction:column;gap:110px}
+.tl-line{position:absolute;top:0;bottom:0;left:50%;width:1px;margin-left:-.5px;background:rgba(176,138,85,.28)}
+.tl-fill{position:absolute;inset:0;background:#B08A55;transform-origin:top;transform:scaleY(var(--f,0))}
+.tl-item{display:grid;grid-template-columns:minmax(0,1fr) 90px minmax(0,1fr);align-items:center}
+.tl-art{display:flex;justify-content:flex-end;padding-right:24px}
+.tl-node{display:flex;justify-content:center;grid-column:2}
+.tl-text{padding-left:24px;display:flex;flex-direction:column;gap:6px}
+.tl-item.rev .tl-art{order:3;justify-content:flex-start;padding:0 0 0 24px}
+.tl-item.rev .tl-node{order:2}
+.tl-item.rev .tl-text{order:1;text-align:right;padding:0 24px 0 0;align-items:flex-end}
+.tl-dot{width:22px;height:22px;transform:rotate(45deg);border:1px solid #B08A55;background:#FBF6F1;position:relative;transition:background .8s ease .4s}
+.tl-dot::after{content:"";position:absolute;inset:5px;background:#B4636A;transform:scale(0);transition:transform .8s cubic-bezier(.16,.8,.2,1) .5s}
+.tl-item.in .tl-dot::after{transform:scale(1)}
+@keyframes heartBeat{0%,60%,100%{transform:scale(1)}20%{transform:scale(1.18)}40%{transform:scale(.96)}}
+.tl-heart{display:block;width:32px;height:30px;overflow:visible;background:#FBF6F1;border-radius:50%;padding:3px;box-shadow:0 0 0 6px #FBF6F1}
+.tl-heart .h-out{fill:#FBF6F1;stroke:#B08A55;stroke-width:1.3}
+.tl-heart .h-in{fill:#B4636A;transform-box:fill-box;transform-origin:50% 55%;transform:scale(0);transition:transform .9s cubic-bezier(.16,.8,.2,1) .5s}
+.tl-item.in .tl-heart .h-in{transform:scale(.62)}
+.tl-item.in .tl-heart{animation:heartBeat 2.4s ease-in-out 1.4s infinite}
+
+/* ---------- invitation spread ---------- */
+.inv{display:grid;grid-template-columns:minmax(250px,1fr) minmax(0,540px) minmax(250px,1fr);gap:48px;align-items:center}
+.fam-l{text-align:right;align-items:flex-end}
+.fam-r{text-align:left;align-items:flex-start}
+.card{container-type:inline-size;position:relative;width:100%;aspect-ratio:736/1308}
+
+/* ---------- gallery ---------- */
+.alb{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.alb .big{grid-column:span 2;grid-row:span 2}
+.alb .sm{aspect-ratio:2/3}
+.alb.rev .big{grid-column:2 / span 2;grid-row:1 / span 2}
+.alb.rev .sm{grid-column:1}
+.tile{position:relative;display:block;overflow:hidden;border:0;padding:0;margin:0;cursor:zoom-in;background:#F2EBE4;width:100%;height:100%}
+.tile img{width:100%;height:100%;object-fit:cover;display:block}
+.tile .hov{position:absolute;inset:0;transition:transform 1.4s cubic-bezier(.16,.8,.2,1)}
+.tile:hover .hov{transform:scale(1.06)}
+.tile::after{content:"";position:absolute;inset:12px;border:1px solid rgba(255,255,255,0);transition:border-color .6s,inset .6s;pointer-events:none}
+.tile:hover::after{border-color:rgba(255,255,255,.8);inset:18px}
+.tile:focus-visible{outline:1px solid #B5474C;outline-offset:4px}
+.alb .big .tile img{object-position:50% 40%}
+.alb.land{grid-template-columns:repeat(3,minmax(0,1fr))}
+.alb.land .ls{aspect-ratio:3/2}
+.alb-note{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;background:#FBF6F1;border:1px solid #D7C2AC;box-shadow:inset 0 0 0 6px #FBF6F1,inset 0 0 0 7px rgba(190,160,132,.45);padding:16px}
+.cover-art{width:40cqw;height:auto;margin-bottom:.5cqw;filter:saturate(.58) sepia(.12)}
+
+/* ---------- controls ---------- */
+.uline{width:100%;font:400 20px/1.4 'Cormorant Garamond',Georgia,serif;color:#4A1E22;background:transparent;border:0;border-bottom:1px solid rgba(74,30,34,.35);border-radius:0;padding:10px 2px;outline:none;transition:border-color .3s,box-shadow .3s}
+.uline:focus{border-bottom-color:#B5474C;box-shadow:0 1px 0 0 #B5474C}
+.uline::placeholder{color:rgba(74,30,34,.55);font-style:italic}
+/* fairy-tale ribbon buttons: a satin pill with a stitched inner line and a bow tied on top */
+@keyframes wiggle{0%,100%{transform:rotate(0)}25%{transform:rotate(-12deg)}75%{transform:rotate(10deg)}}
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:14px;min-height:58px;padding:4px 48px 0;border-radius:999px;border:1px solid #C1A386;background:linear-gradient(180deg,#FBF7F2 0%,#ECE0D5 100%);color:#7A2E36;cursor:pointer;text-decoration:none;font:500 18px/1 'Cormorant Unicase','Cormorant Garamond',serif;letter-spacing:.14em;white-space:nowrap;box-shadow:inset 0 0 0 4px #FBF7F2,inset 0 0 0 5px rgba(190,160,132,.55),0 14px 28px rgba(190,160,132,.3);transition:transform .45s cubic-bezier(.16,.8,.2,1),box-shadow .45s,background .45s}
+.btn::before{content:"";position:absolute;left:50%;top:-21px;width:64px;height:32px;margin-left:-32px;background:url(assets/bfdae63c31b81bab7e05d2fe092a7323.png) center/contain no-repeat;transform-origin:50% 60%}
+.btn svg{transition:transform .45s cubic-bezier(.16,.8,.2,1)}
+.btn:hover{transform:translateY(-3px);background:linear-gradient(180deg,#F8F1EA 0%,#E6D5C8 100%);box-shadow:inset 0 0 0 4px #F8F1EA,inset 0 0 0 5px rgba(190,160,132,.7),0 20px 36px rgba(190,160,132,.4)}
+.btn:hover::before{animation:wiggle .9s ease-in-out}
+.btn:hover svg{transform:translateX(6px)}
+.btn:active{transform:translateY(0) scale(.98)}
+.btn-line{background:linear-gradient(180deg,#FFFDFB 0%,#F7F1EA 100%)}
+.btn:focus-visible{outline:1px dashed #B5474C;outline-offset:5px}
+.opt{flex:1 1 210px;display:flex;align-items:center;gap:14px;text-align:left;min-height:60px;padding:12px 22px;border:1px solid #D7C2AC;background:#FFFDFB;color:#4A1E22;font:400 19px/1.25 'Cormorant Garamond',Georgia,serif;cursor:pointer;border-radius:999px;box-shadow:inset 0 0 0 3px #FFFDFB,inset 0 0 0 4px rgba(190,160,132,.35);transition:border-color .3s,background .3s,transform .3s}
+.opt:hover{border-color:#A97C72;transform:translateY(-2px)}
+.opt .hrt{flex:0 0 20px;width:20px;height:18px}
+.opt .hrt path{fill:none;stroke:#A97C72;stroke-width:1.6;transition:fill .4s}
+.opt.on{border-color:#A97C72;background:#F2E8DF;box-shadow:inset 0 0 0 3px #F2E8DF,inset 0 0 0 4px rgba(169,124,114,.6)}
+.opt.on .hrt path{fill:#A1535A;stroke:#A1535A}
+.opt:focus-visible{outline:1px dashed #B5474C;outline-offset:3px}
+.lang{display:flex;gap:2px;padding:4px;border-radius:999px;border:1px solid #C1A386;background:rgba(252,249,244,.92);box-shadow:inset 0 0 0 3px rgba(252,249,244,.92),inset 0 0 0 4px rgba(190,160,132,.4),0 8px 20px rgba(190,160,132,.25);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.lang button{min-width:48px;min-height:38px;border:0;border-radius:999px;background:transparent;color:#7A2E36;font:500 16px/1 'Cormorant Unicase',serif;letter-spacing:.12em;cursor:pointer;transition:background .4s,color .4s}
+.lang button.on{background:linear-gradient(180deg,#F4ECE4,#E6D5C8);color:#5A2028;box-shadow:inset 0 0 0 1px rgba(169,124,114,.6)}
+.lang button:focus-visible{outline:1px dashed #B5474C;outline-offset:2px}
+@keyframes eqBar{0%,100%{transform:scaleY(.3)}50%{transform:scaleY(1)}}
+.music{width:48px;height:48px;border-radius:50%;border:1px solid #C1A386;background:rgba(252,249,244,.92);box-shadow:inset 0 0 0 3px rgba(252,249,244,.92),inset 0 0 0 4px rgba(190,160,132,.4),0 8px 20px rgba(190,160,132,.25);display:flex;align-items:center;justify-content:center;cursor:pointer;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);transition:transform .3s}
+.music:hover{transform:scale(1.06)}
+.music:focus-visible{outline:1px dashed #B5474C;outline-offset:3px}
+.music .eq{display:flex;align-items:flex-end;gap:3px;height:16px}
+.music .eq i{display:block;width:3px;height:16px;border-radius:2px;background:#A1535A;transform-origin:50% 100%;transform:scaleY(.25);opacity:.55}
+.music.on .eq i{opacity:1;animation:eqBar 1s ease-in-out infinite}
+.music.on .eq i:nth-child(2){animation-delay:.2s}
+.music.on .eq i:nth-child(3){animation-delay:.45s}
+.music.on .eq i:nth-child(4){animation-delay:.1s}
+.lb-img{animation:lbIn .5s cubic-bezier(.16,.8,.2,1) both}
+.lb-btn{width:52px;height:52px;border-radius:50%;border:1px solid rgba(255,255,255,.5);background:transparent;color:#FFFFFF;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .3s,color .3s}
+.lb-btn:hover{background:#FFFFFF;color:#B5474C}
+.lb-btn:focus-visible{outline:1px solid #FFFFFF;outline-offset:3px}
+
+/* ---------- candy-stripe wallpaper ---------- */
+.stripes{background-color:#FDF8F2;background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.22) 0 1px,rgba(255,255,255,0) 1px 5px),repeating-linear-gradient(90deg,#ECE2DA 0 64px,#FDF8F2 64px 128px)}
+
+/* ---------- photo inside the floral cartouche ---------- */
+.ph-mask{overflow:hidden;-webkit-mask-image:url(assets/2f85166b6381cb5f48bd8193082ad0fe.png);mask-image:url(assets/2f85166b6381cb5f48bd8193082ad0fe.png);-webkit-mask-size:100% 100%;mask-size:100% 100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat}
+.cover-card{container-type:inline-size;position:relative;aspect-ratio:1015 / 1885;width:min(100vw, calc(100vh * .5385), 540px);width:min(100vw, calc(100svh * .5385), 540px);-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 6%,#000 94%,transparent 100%),linear-gradient(180deg,transparent 0,#000 3%,#000 97%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent 0,#000 6%,#000 94%,transparent 100%),linear-gradient(180deg,transparent 0,#000 3%,#000 97%,transparent 100%);mask-composite:intersect}
+.cover-bg{background-color:#FCF8EF;background-image:linear-gradient(90deg,#EDE2DA 0 50%,#FCF8EF 50% 100%);background-size:calc(min(100vw, 53.85vh, 540px) * .083) 100%;background-position:50% 0}
+.pat-bows{background:#FFFFFF url(assets/3bf01bf249ed30ef5be503cf2f95a3a4.jpg) 0 0 / 300px auto repeat}
+.pat-trellis{background:#F7F1EE url(assets/ae2aff107221d92b02e6ff344f134f26.jpg) center / cover no-repeat}
+.pat-damask{background:#F1E7E1 url(assets/c0e6fe53945879d5b6ad3ba236469538.jpg) center top / cover no-repeat}
+.pat-toile{background:#FBF6F1 url(assets/6d3b11c779ca905d9ef4502a918e982d.jpg) center / cover no-repeat}
+@keyframes paradeWalk{from{transform:translateX(-100%)}to{transform:translateX(100vw)}}
+.parade{animation:paradeWalk 26s linear infinite}
+@keyframes swaySm{0%,100%{transform:rotate(-1.2deg)}50%{transform:rotate(1.2deg)}}
+.sway-sm{transform-origin:50% -20%;animation:swaySm 6s ease-in-out infinite}
+.cover-card .uline{font-size:max(16px, 4.1cqw);text-align:center;padding:1.6cqw 2px;background:rgba(255,253,251,.55)}
+.cover-card .btn{min-height:max(50px, 11cqw);font-size:max(15px, 3.9cqw);padding:4px 9cqw 0}
+.venue-card{container-type:inline-size;position:relative;aspect-ratio:736 / 1308;width:min(640px, 100%, calc(96vh * .5627));margin:0 auto}
+.venue-card .btn{padding:4px 22px 0;font-size:max(14px, 3.4cqw)}
+@keyframes pinBob{0%,100%{transform:translate(-50%,-100%)}50%{transform:translate(-50%,calc(-100% - 8px))}}
+.venue-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:36px 64px;max-width:1280px;margin:0 auto}
+.venue-row .venue-card{flex:0 1 auto;margin:0;width:min(560px, 100%, calc(92vh * .5627))}
+.venue-row .mapcard{flex:1 1 440px;max-width:600px;margin:0}
+@media (min-width:901px){
+  .venue-row{align-items:stretch;flex-wrap:nowrap;gap:56px;max-width:1180px}
+  .venue-row{--cw:min(520px, calc((100vw - 96px) / 2))}
+  .venue-row .venue-card{flex:0 0 var(--cw);width:var(--cw);max-width:none;height:calc(var(--cw) * 1308 / 736);min-height:0;align-self:center}
+  .venue-row .mapcard{flex:0 0 var(--cw);width:var(--cw);max-width:none;height:calc(var(--cw) * 1308 / 736);align-self:center;display:flex;flex-direction:column}
+  .venue-row .map-art{flex:1 1 auto;aspect-ratio:auto;min-height:320px}
+  .venue-row .map-foot{padding:22px 16px 16px}
+}
+.mapcard{display:block;width:min(470px,100%);margin:46px auto 0;text-decoration:none;border-radius:22px;border:1px solid #C1A386;background:#FEF9F6;padding:8px;box-shadow:inset 0 0 0 4px #FEF9F6,inset 0 0 0 5px rgba(190,160,132,.45),0 24px 50px rgba(110,80,70,.18);transition:transform .45s cubic-bezier(.16,.8,.2,1),box-shadow .45s}
+.mapcard:hover{transform:translateY(-4px);box-shadow:inset 0 0 0 4px #FEF9F6,inset 0 0 0 5px rgba(190,160,132,.6),0 32px 60px rgba(110,80,70,.26)}
+.mapcard:focus-visible{outline:1px dashed #B5474C;outline-offset:4px}
+.map-art{position:relative;display:block;aspect-ratio:16 / 9;border-radius:15px;overflow:hidden}
+.map-pin{position:absolute;left:50%;top:50%;animation:pinBob 1.8s ease-in-out infinite;filter:drop-shadow(0 6px 6px rgba(120,40,50,.3))}
+.map-foot{display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;padding:20px 14px 14px}
+.map-cta{display:inline-flex;align-items:center;gap:10px;margin-top:6px;font:600 13px/1 'Cormorant Garamond',Georgia,serif;letter-spacing:.24em;text-transform:uppercase;color:#A1535A;transition:gap .4s}
+.mapcard:hover .map-cta{gap:16px}
+@media (min-width:901px){
+  .hero{padding-top:60px !important;padding-bottom:calc(clamp(86px, 13vh, 150px) + 46px) !important}
+  .hero{padding-top:18px !important;padding-bottom:calc(clamp(86px, 13vh, 150px) + 10px) !important}
+  .hero-stage{width:min(640px, calc((100vh - 36px) * .5615)) !important}
+  .hero .h1{padding-top:64px !important;padding-bottom:30px !important;gap:12px !important}
+  .hero-stage{flex:0 0 auto !important}
+  .hero .h8{display:none !important}
+  .par-a{transform:translateY(calc(var(--p, 0) * -50px))}
+  .par-b{transform:translateY(calc(var(--p, 0) * 36px))}
+}
+
+/* ---------- slide-to-open puzzle ---------- */
+@keyframes capShake{0%,100%{transform:translateX(0)}20%,60%{transform:translateX(-9px)}40%,80%{transform:translateX(9px)}}
+.cap-ov{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(74,30,34,.32);-webkit-backdrop-filter:blur(5px);backdrop-filter:blur(5px);animation:fade .4s ease both}
+.cap{position:relative;width:min(470px,100%);padding:34px 18px 14px;background:#FDF9F4;border:1px solid #C1A386;border-radius:24px;box-shadow:inset 0 0 0 5px #FDF9F4,inset 0 0 0 6px rgba(190,160,132,.45),0 30px 70px rgba(74,30,34,.3);animation:lbIn .5s cubic-bezier(.16,.8,.2,1) both}
+.cap.shake{animation:capShake .45s ease}
+.cap-bow{position:absolute;top:-30px;left:50%;width:110px;margin-left:-55px;height:auto;filter:saturate(.5) sepia(.15)}
+.cap-img{container-type:inline-size;position:relative;width:100%;aspect-ratio:1600 / 587;border-radius:14px;overflow:hidden;background:#FBF6EF url(assets/3bda2bf7798e3346a112a6799c59e5fa.jpg) 0 0 / 100% 100% no-repeat;box-shadow:inset 0 0 0 1px rgba(190,160,132,.5)}
+.cap{--sx:0;--tx:.6;--ty:8}
+.cap-hole,.cap-piece{position:absolute;width:22cqw;height:20.24cqw;top:calc(var(--ty) * 1cqw)}
+.cap-hole{left:calc(var(--tx) * 78cqw)}
+.cap-piece{left:calc(var(--sx) * 78cqw)}
+.cap-piece i{background-position:calc(var(--tx) * -78cqw) calc(var(--ty) * -1cqw)}
+.cap-fill{width:calc(var(--sx) * (100% - 76px) + 38px)}
+.cap-handle{left:calc(var(--sx) * (100% - 76px))}
+.cap .cap-piece,.cap .cap-fill,.cap .cap-handle{transition:left .45s cubic-bezier(.2,.8,.2,1),width .45s cubic-bezier(.2,.8,.2,1),background .4s}
+.cap.dragging .cap-piece,.cap.dragging .cap-fill,.cap.dragging .cap-handle{transition:none}
+.cap.moved .cap-hint{opacity:0}
+.cap-hole{filter:drop-shadow(0 0 1.5px rgba(255,255,255,.95))}
+.cap-hole i,.cap-piece i{display:block;width:100%;height:100%;-webkit-clip-path:polygon(50.0% 23.9%, 50.1% 22.7%, 50.9% 19.4%, 52.8% 14.6%, 56.2% 9.2%, 61.3% 4.4%, 67.7% 1.1%, 75.0% 0.0%, 82.5% 1.5%, 89.4% 5.4%, 95.1% 11.5%, 98.7% 19.0%, 100.0% 27.4%, 98.7% 36.0%, 95.1% 44.5%, 89.4% 52.6%, 82.5% 60.2%, 75.0% 67.5%, 67.7% 74.4%, 61.3% 81.0%, 56.2% 87.1%, 52.8% 92.3%, 50.9% 96.4%, 50.1% 99.1%, 50.0% 100.0%, 49.9% 99.1%, 49.1% 96.4%, 47.2% 92.3%, 43.8% 87.1%, 38.7% 81.0%, 32.3% 74.4%, 25.0% 67.5%, 17.5% 60.2%, 10.6% 52.6%, 4.9% 44.5%, 1.3% 36.0%, 0.0% 27.4%, 1.3% 19.0%, 4.9% 11.5%, 10.6% 5.4%, 17.5% 1.5%, 25.0% 0.0%, 32.3% 1.1%, 38.7% 4.4%, 43.7% 9.2%, 47.2% 14.6%, 49.1% 19.4%, 49.9% 22.7%);clip-path:polygon(50.0% 23.9%, 50.1% 22.7%, 50.9% 19.4%, 52.8% 14.6%, 56.2% 9.2%, 61.3% 4.4%, 67.7% 1.1%, 75.0% 0.0%, 82.5% 1.5%, 89.4% 5.4%, 95.1% 11.5%, 98.7% 19.0%, 100.0% 27.4%, 98.7% 36.0%, 95.1% 44.5%, 89.4% 52.6%, 82.5% 60.2%, 75.0% 67.5%, 67.7% 74.4%, 61.3% 81.0%, 56.2% 87.1%, 52.8% 92.3%, 50.9% 96.4%, 50.1% 99.1%, 50.0% 100.0%, 49.9% 99.1%, 49.1% 96.4%, 47.2% 92.3%, 43.8% 87.1%, 38.7% 81.0%, 32.3% 74.4%, 25.0% 67.5%, 17.5% 60.2%, 10.6% 52.6%, 4.9% 44.5%, 1.3% 36.0%, 0.0% 27.4%, 1.3% 19.0%, 4.9% 11.5%, 10.6% 5.4%, 17.5% 1.5%, 25.0% 0.0%, 32.3% 1.1%, 38.7% 4.4%, 43.7% 9.2%, 47.2% 14.6%, 49.1% 19.4%, 49.9% 22.7%)}
+.cap-hole i{background:rgba(74,30,34,.45)}
+.cap-piece{filter:drop-shadow(0 0 0.8px #A1535A) drop-shadow(0 0 0.8px #A1535A) drop-shadow(0 0 2px #FFFFFF) drop-shadow(0 8px 10px rgba(74,30,34,.5));z-index:2}
+.cap-piece i{background-color:#FDF3EF}
+.cap-hint{transition:opacity .3s}
+.cap-track.moved .cap-hint{opacity:0}
+.cap-piece i{background-image:url(assets/3bda2bf7798e3346a112a6799c59e5fa.jpg);background-repeat:no-repeat;background-size:100cqw 36.69cqw}
+.cap-track{position:relative;height:54px;margin-top:16px;border-radius:999px;background:#EFE6DC;box-shadow:inset 0 0 0 1px rgba(190,160,132,.55)}
+.cap-fill{position:absolute;left:0;top:0;bottom:0;border-radius:999px;background:linear-gradient(90deg,#F4E6E1,#E7CBC8)}
+.cap-hint{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding-left:60px;font:italic 400 16px/1 'Cormorant Garamond',Georgia,serif;color:#8C7A68;pointer-events:none}
+.cap-handle{position:absolute;top:-1px;width:76px;height:56px;border-radius:999px;border:1px solid #8E3F46;background:linear-gradient(180deg,#C07A80,#A1535A);color:#FFFFFF;display:flex;align-items:center;justify-content:center;cursor:grab;touch-action:none;box-shadow:inset 0 0 0 3px rgba(255,255,255,.18),0 8px 18px rgba(161,83,90,.35)}
+.cap-handle:active{cursor:grabbing}
+.cap-handle:focus-visible{outline:1px dashed #B5474C;outline-offset:4px}
+.cap-handle.anim,.cap-piece.anim,.cap-fill.anim{transition:left .45s cubic-bezier(.2,.8,.2,1),width .45s cubic-bezier(.2,.8,.2,1)}
+.cap.ok .cap-handle{background:linear-gradient(180deg,#9DB48F,#7D9A6E);border-color:#6C8A5E}
+.cap.ok .cap-piece{filter:drop-shadow(0 0 3px #FFFFFF)}
+.cap-foot{display:flex;align-items:center;gap:6px;margin-top:10px}
+.cap-ic{width:44px;height:44px;border:0;border-radius:50%;background:transparent;color:#8C7A68;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:background .3s,color .3s}
+.cap-ic:hover{background:#F2E8DF;color:#4A1E22}
+.cap-ic:focus-visible{outline:1px dashed #B5474C;outline-offset:2px}
+
+/* ---------- story: horizontal swipe ---------- */
+.hs{display:flex;gap:18px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;scrollbar-width:none;padding:44px max(20px, calc(50vw - 520px)) 34px;scroll-padding-inline:max(20px, calc(50vw - 520px))}
+.hs::-webkit-scrollbar{display:none}
+.hs:focus-visible{outline:1px dashed #B5474C;outline-offset:-6px}
+.hs-card{flex:0 0 min(1040px, calc(100vw - 40px));scroll-snap-align:center;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:28px 72px;padding:38px clamp(20px,4vw,56px) 40px;border-radius:28px;background:rgba(255,253,251,.75);border:1px solid rgba(217,154,166,.35);box-shadow:0 24px 50px rgba(110,80,70,.08);opacity:.45;transform:scale(.93);transition:opacity .6s ease,transform .7s cubic-bezier(.16,.8,.2,1)}
+.hs-card.on{opacity:1;transform:none}
+.hs-card .art{flex:0 0 auto;width:min(320px,62vw);aspect-ratio:1;position:relative;transform:rotate(-14deg) scale(.86);transition:transform 1s cubic-bezier(.16,.8,.2,1)}
+.hs-card.on .art{transform:none}
+.hs-card .ring{position:absolute;inset:0;border-radius:50%;border:1px dashed rgba(201,111,130,.6);animation:spin 30s linear infinite}
+.hs-card .ring span{position:absolute;width:10px;height:10px;border-radius:50%;background:#D97E93}
+.hs-card .disc{position:absolute;inset:16px;border-radius:50%;background:radial-gradient(circle at 50% 40%,#FFFFFF,#FCEFF1);box-shadow:0 26px 50px rgba(120,50,56,.12);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.hs-card .disc img{height:auto}
+.hs-card .tx{flex:1 1 360px;max-width:540px;min-width:0;display:flex;flex-direction:column;gap:12px}
+.hs-card .tx>*{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .8s cubic-bezier(.16,.8,.2,1)}
+.hs-card.on .tx>*{opacity:1;transform:none}
+.hs-card.on .tx>*:nth-child(2){transition-delay:.1s}
+.hs-card.on .tx>*:nth-child(3){transition-delay:.2s}
+.hs-num{margin:0;font-weight:300;font-size:20px;letter-spacing:.2em;color:#C26A80}
+.hs-title{margin:0;font-weight:400;font-size:clamp(28px,3.4vw,46px);line-height:1.08;color:#4A1E22}
+.hs-body{margin:0;font:400 clamp(17px,1.5vw,20px)/1.75 'Cormorant Garamond',Georgia,serif;color:#4A1E22;text-wrap:pretty}
+.hs-arrow{width:48px;height:48px;border-radius:50%;border:1px solid #D99AA6;background:#FFF7F8;color:#AE4F66;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:background .3s,transform .3s}
+.hs-arrow:hover{background:#F8DDE2;transform:translateY(-2px)}
+.hs-arrow:focus-visible{outline:1px dashed #B5474C;outline-offset:3px}
+.hs-hint{font:italic 400 16px/1.3 'Cormorant Garamond',Georgia,serif;color:#8C7A68}
+button.dotn{padding:0;cursor:pointer;background:transparent}
+@media (max-width:720px){
+  .hs{gap:12px;padding:30px 20px 26px}
+  .hs-card{flex-basis:calc(100vw - 52px);gap:18px;padding:26px 18px 28px;border-radius:22px}
+  .hs-card .art{width:min(220px,56vw)}
+  .hs-body{font-size:16.5px;line-height:1.65}
+}
+
+/* interlude photo: soft iris reveal when it scrolls into view */
+.rvon [data-rv="iris"]{transition:clip-path 1.6s cubic-bezier(.6,0,.2,1),transform 1.6s cubic-bezier(.16,.8,.2,1)}
+.rvon [data-rv="iris"]:not(.in){clip-path:circle(8% at 50% 50%);transform:scale(.94)}
+.rvon [data-rv="iris"].in{clip-path:circle(75% at 50% 50%)}
+
+/* ---------- pink accents (shades of rose over the ivory base) ---------- */
+.dotn.on{background:#C96F82 !important;border-color:#C96F82 !important;color:#FFFFFF}
+.dotn{border-color:rgba(201,111,130,.5) !important;color:#AE4F66 !important}
+.btn{background:linear-gradient(180deg,#FFF7F8 0%,#F6DCE1 100%) !important;border-color:#D99AA6 !important;color:#7A2E3E !important;box-shadow:inset 0 0 0 4px #FFF7F8,inset 0 0 0 5px rgba(217,154,166,.55),0 14px 28px rgba(201,111,130,.22) !important}
+.btn:hover{background:linear-gradient(180deg,#FDEEF1 0%,#F0C9D1 100%) !important}
+.lang button.on{background:linear-gradient(180deg,#FCE7EB,#F2C9D2) !important}
+.opt.on{background:#FBE8EC !important;border-color:#D98C9C !important}
+.opt.on .hrt path{fill:#C96F82 !important;stroke:#C96F82 !important}
+.tl-heart .h-in{fill:#D17A8E !important}
+.bows img,.burst img{filter:saturate(.85) !important}
+.uline:focus{border-bottom-color:#C96F82 !important;box-shadow:0 1px 0 0 #C96F82 !important}
+.seal-glow{background:radial-gradient(circle,rgba(255,226,232,.95) 0%,rgba(244,196,206,.55) 40%,rgba(244,196,206,0) 70%) !important}
+.cap-handle{background:linear-gradient(180deg,#D88A9A,#B95C72) !important}
+.cap-fill{background:linear-gradient(90deg,#FBEAED,#F1C7D0) !important}
+
+@media (max-width:560px){ .inv{grid-template-columns:minmax(0,1fr) !important;gap:30px !important} .fam-l,.fam-r{white-space:nowrap} }
+
+/* ---------- in memoriam lotus ---------- */
+.lotus{display:inline-block;width:1.05em;height:.75em;margin-right:.35em;vertical-align:-.02em;fill:#2E2626;opacity:.9}
+.lotus line{stroke:#2E2626;stroke-width:1.2;stroke-linecap:round}
+
+/* ---------- falling bows ---------- */
+@keyframes bwFall{from{transform:translate3d(0,-14vh,0)}to{transform:translate3d(0,114vh,0)}}
+@keyframes bwSway{0%{transform:translateX(-30px) rotate(-30deg)}100%{transform:translateX(30px) rotate(24deg)}}
+@keyframes bwBurst{0%{transform:translate3d(0,-18vh,0) rotate(0);opacity:1}80%{opacity:1}100%{transform:translate3d(var(--dx,0px),112vh,0) rotate(var(--rot,420deg));opacity:0}}
+.bows{position:fixed;inset:0;z-index:60;pointer-events:none;overflow:hidden}
+.bw{position:absolute;top:0;animation:bwFall linear infinite;will-change:transform}
+.bw img{display:block;height:auto;animation:bwSway ease-in-out infinite alternate;filter:drop-shadow(0 4px 6px rgba(169,124,114,.25))}
+.burst{position:fixed;inset:0;z-index:82;pointer-events:none;overflow:hidden}
+.burst img{position:absolute;top:0;height:auto;opacity:0;animation:bwBurst 3.4s cubic-bezier(.35,.1,.55,1) forwards}
+@media (max-width:600px){ .bw:nth-child(3n){display:none} }
+/* softer, more grown-up palette: tone down the pink artwork */
+.bw:nth-child(2n){display:none}
+.bows{opacity:.55}
+.bows img,.burst img,.btn::before{filter:saturate(.5) sepia(.15)}
+.sc .art img,.tl-art img,.parade img,#rsvp img,.map-pin,.cover-card>img,.venue-card>img,.h-card>img,.h1>img,footer img{filter:saturate(.58) sepia(.12)}
+.pat-bows,.pat-trellis,.pat-damask,.pat-toile{filter:none}
+@keyframes toileDrift{0%{transform:scale(1) translate(0,0)}100%{transform:scale(1.07) translate(-1.6%,-1.2%)}}
+.toile-drift{opacity:.92;filter:saturate(.6) sepia(.08);animation:toileDrift 26s ease-in-out infinite alternate}
+.cover-parade{position:absolute;left:0;right:0;bottom:0;height:clamp(86px,13vh,150px);z-index:3;overflow:hidden;pointer-events:none;background:linear-gradient(180deg,rgba(252,248,239,0),rgba(252,248,239,.85) 45%)}
+@keyframes paradeLoop{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+.parade-loop{position:absolute;left:0;bottom:8px;height:calc(100% - 12px);display:flex;align-items:flex-end;gap:70px;width:max-content;animation:paradeLoop 34s linear infinite}
+.parade-loop img{height:100%;width:auto;max-width:none;filter:saturate(.58) sepia(.12)}
+.keeps{position:relative;max-width:900px;margin:60px auto 10px;padding:0 18px;display:flex;align-items:flex-end;justify-content:center;gap:clamp(10px,3.4vw,44px)}
+.kp img{display:block;width:100%;height:auto}
+.kp-glass{width:clamp(66px,11vw,128px);margin-bottom:4%}
+.kp-bouquet{width:clamp(84px,14vw,158px);align-self:center}
+.kp-dress{width:clamp(104px,18vw,206px)}
+.kp-candles{width:clamp(76px,12.5vw,138px)}
+@keyframes kSway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(4deg)}}
+.k-sway{transform-origin:50% 92%;animation:kSway 4.2s ease-in-out infinite}
+@keyframes kHang{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}
+.k-hang{transform-origin:50% 0;animation:kHang 5.6s ease-in-out infinite}
+@keyframes kGlow{0%,100%{filter:saturate(.58) sepia(.12) drop-shadow(0 0 0 rgba(228,170,96,0))}50%{filter:saturate(.58) sepia(.12) drop-shadow(0 -6px 12px rgba(228,170,96,.6))}}
+.k-glow{animation:kGlow 2.6s ease-in-out infinite}
+
+@media (max-width:900px){
+  .inv{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 20px;align-items:start}
+  .inv .card-cell{grid-column:1 / -1;order:-1;max-width:460px;width:100%;justify-self:center}
+  .fam-l,.fam-r{text-align:center;align-items:center}
+  .sc{flex-direction:column;gap:22px;padding:112px 22px 36px;justify-content:center}
+  .sc .art{width:min(210px,52vw)}
+  .sc .tx{flex:0 1 auto;gap:10px}
+  .sc .tx p{font-size:15.5px !important;line-height:1.6 !important}
+  .tl{gap:80px}
+  .tl-line{left:21px}
+  .tl-item,.tl-item.rev{grid-template-columns:42px minmax(0,1fr);row-gap:18px}
+  .tl-item .tl-node,.tl-item.rev .tl-node{grid-column:1;grid-row:1 / span 2;order:0;align-self:start;padding-top:8px}
+  .tl-item .tl-art,.tl-item.rev .tl-art{grid-column:2;grid-row:1;order:0;justify-content:flex-start;padding:0 0 0 14px}
+  .tl-item .tl-text,.tl-item.rev .tl-text{grid-column:2;grid-row:2;order:0;text-align:left;align-items:flex-start;padding:0 0 0 14px}
+  .alb{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .alb .big,.alb.rev .big{grid-column:1 / -1;grid-row:auto;aspect-ratio:2/3}
+  .alb.land{grid-template-columns:minmax(0,1fr)}
+  .alb.rev .sm{grid-column:auto}
+  .hide-sm{display:none}
+}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation:none !important;transition:none !important}
+}
+</style>
+
+</head>
+<body>
+<div id="dc-root"></div>
+<template id="dc-tpl">
+
+<div data-book="" style="position: relative; font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif; color: #4A1E22; background: #FBF6F1; overflow-x: clip">
+
+<!-- ======== fixed: language + reading progress ======== -->
+<audio data-bgm-one="" preload="none" loop="loop" playsInline="true"></audio>
+<div style="position: fixed; top: 14px; right: 14px; z-index: 90; display: flex; align-items: center; gap: 10px">
+  <sc-if value="{{ opened }}" hint-placeholder-val="{{ false }}">
+    <button type="button" class="music {{ musicCls }}" aria-label="{{ musicLabel }}" aria-pressed="{{ playing }}" onClick="{{ toggleMusic }}">
+      <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    </button>
+  </sc-if>
+  <div class="lang" role="group" aria-label="Ngôn ngữ · Language">
+    <button type="button" class="{{ viCls }}" aria-pressed="{{ isVi }}" onClick="{{ setVi }}">VI</button>
+    <button type="button" class="{{ enCls }}" aria-pressed="{{ isEn }}" onClick="{{ setEn }}">EN</button>
+  </div>
+</div>
+<sc-if value="{{ bowsOn }}" hint-placeholder-val="{{ true }}">
+  <div class="bows" aria-hidden="true">
+    <span class="bw" style="left: 4%; animation-duration: 14s; animation-delay: -2s"><img src="assets/bfdae63c31b81bab7e05d2fe092a7323.png" alt="" style="width: 36px; opacity: .9; animation-duration: 3.2s"></span>
+    <span class="bw" style="left: 13%; animation-duration: 18s; animation-delay: -9s"><img src="assets/bfdae63c31b81bab7e05d2fe092a7323.png" alt="" style="width: 22px; opacity: .7; animation-duration: 2.6s"></span>
+    <span class="bw" style="left: 22%; animation-duration: 12s; animation-delay: -5s"><img src="assets/bfdae63c31b81bab7e05d2fe092a7323.png" alt="" style="width: 30px; opacity: .85; animation-duration: 3.6s"></span>
+    <span class="bw" style="left: 31%; animation-duration: 20s; animation-delay: -14s"><img src="assets/bfdae63c31b81bab7e05d2fe092a7323.png" alt="" style="width: 18px; opacity: .6; animation-duration: 2.8s"></span>
+    <span class="bw" style="left: 41%; animation-duration: 15s; animation-delay: -7s"><img src="assets/bfdae63c31b81bab7e05d2fe092a7323.png" alt="" style="width: 32px; opacity: .9; animation-duration: 3s"></span>
+    <span class="bw" style="left: 50%; animation-duration: 17s; animation-delay: -1s"><img src="assets/bfdae63c31b81bab7e05d2fe092a7323.png" alt="" style="width: 24px; opacity: .75; animation-duration: 3.4s"></span>
+    <span class="bw" style="left: 59%; animation-duration: 13s; animation-delay: -11s"><img src="assets/bfdae63c31b81bab7e05d2fe092a7323.png" alt="" style="width: 38px; opacity: .92; animation-duration: 2.9s"></span>
+    <span class="bw" style="left: 68%; animation-duration: 19s; animation-delay: -4s"><img src="assets/bfdae63c31b81bab7e05d2fe092a7323.png" alt="" style="width: 20px; opacity: .65; animation-duration: 3.8s"></span>
+    <span class="bw" style="left: 76%; animation-duration: 16s; animation-delay: -12s"><img src="assets/bfdae63c31b81bab7e05d2fe092a7323.png" alt="" style="width: 28px; opacity: .85; animation-duration: 3.1s"></span>
+    <span class="bw" style="left: 85%; animation-duration: 14s; animation-delay: -6s"><img src="assets/bfdae63c31b81bab7e05d2fe092a7323.png" alt="" style="width: 34px; opacity: .9; animation-duration: 2.7s"></span>
+    <span class="bw" style="left: 92%; animation-duration: 21s; animation-delay: -16s"><img src="assets/bfdae63c31b81bab7e05d2fe092a7323.png" alt="" style="width: 18px; opacity: .6; animation-duration: 3.5s"></span>
+    <span class="bw" style="left: 97%; animation-duration: 15s; animation-delay: -9s"><img src="assets/bfdae63c31b81bab7e05d2fe092a7323.png" alt="" style="width: 24px; opacity: .8; animation-duration: 3.3s"></span>
+  </div>
+</sc-if>
+<sc-if value="{{ opened }}" hint-placeholder-val="{{ false }}">
+  <div aria-hidden="true" style="position: fixed; top: 0; left: 0; right: 0; height: 2px; z-index: 85; background: rgba(176,138,85,.15)">
+    <div style="height: 100%; background: #B08A55; transform-origin: 0 50%; transform: scaleX(var(--gp, 0))"></div>
+  </div>
+</sc-if>
+
+<!-- ================= COVER (guest gate) ================= -->
+<sc-if value="{{ gateShow }}" hint-placeholder-val="{{ true }}">
+<section class="cover-bg" style="position: relative; min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 0; overflow: hidden">
+  <sc-if value="{{ capOpen }}" hint-placeholder-val="{{ false }}">
+  <div class="cap-ov" role="dialog" aria-modal="true" aria-label="{{ t.capTitle }}">
+    <div class="cap {{ capCls }}" data-cap="">
+      <img class="cap-bow" src="assets/bfdae63c31b81bab7e05d2fe092a7323.png" alt="" aria-hidden="true">
+      <p class="uc" style="margin: 0 0 4px; text-align: center; font-weight: 500; font-size: 22px; letter-spacing: .04em; color: #4A1E22">{{ t.capTitle }}</p>
+      <p style="margin: 0 0 16px; text-align: center; font: italic 400 16px/1.4 'Cormorant Garamond', Georgia, serif; color: #6A2E33">{{ capMsg }}</p>
+      <div class="cap-img">
+        <span class="cap-hole"><i></i></span>
+        <span class="cap-piece"><i></i></span>
+      </div>
+      <div class="cap-track">
+        <span class="cap-fill"></span>
+        <span class="cap-hint" aria-hidden="true">{{ t.capHint }}</span>
+        <button type="button" class="cap-handle" aria-label="{{ t.capAria }}" onKeyDown="{{ capKey }}">
+          <svg width="26" height="12" viewBox="0 0 24 10" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M0 5h22M18 1l4 4-4 4"></path></svg>
+        </button>
+      </div>
+      <div class="cap-foot">
+        <button type="button" class="cap-ic" aria-label="{{ t.close }}" onClick="{{ capClose }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M8.5 8.5l7 7M15.5 8.5l-7 7"></path></svg></button>
+        <button type="button" class="cap-ic" aria-label="{{ t.capNew }}" onClick="{{ capRefresh }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.4-5.7M20 4v5h-5"></path></svg></button>
+        <span class="uc" style="margin-left: auto; font-size: 14px; letter-spacing: .06em; color: #A97C72">Minh Hoàng <span class="amp" style="color: #B4636A">&amp;</span> Tuệ Anh</span>
+      </div>
+    </div>
+  </div>
+  </sc-if>
+  <div class="cover-parade" aria-hidden="true">
+    <div class="parade-loop">
+      <img class="bob" src="assets/049d9bab4662b5b735cb6a69b3caac78.png" alt="">
+      <img class="bob" src="assets/049d9bab4662b5b735cb6a69b3caac78.png" alt="">
+      <img class="bob" src="assets/049d9bab4662b5b735cb6a69b3caac78.png" alt="">
+      <img class="bob" src="assets/049d9bab4662b5b735cb6a69b3caac78.png" alt="">
+    </div>
+    <div style="position: absolute; left: 0; right: 0; bottom: 6px; height: 1px; background: rgba(176,138,85,.45)"></div>
+  </div>
+  <div class="cover-card e1">
+    <img src="assets/0f4524aab1bc6d5c0c373aa15d6df9b7.jpg" alt="" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block">
+    <div style="position: absolute; left: 19%; right: 19%; top: 22%; bottom: 20%; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 1.6cqw">
+      <img class="e2 cover-art" src="assets/3e667972cc93159f9be5f8f91bfc351d.png" alt="" aria-hidden="true">
+      <p class="e2" style="margin: 0; font: italic 400 max(15px, 4.2cqw)/1.3 'Cormorant Garamond', Georgia, serif; color: #7A2E36">{{ t.coverKicker }}</p>
+      <h1 class="uc e2" style="margin: 0; font-weight: 400; font-size: max(27px, 7.4cqw); line-height: 1.04; letter-spacing: .02em; color: #4A1E22">Minh Hoàng<br><span class="amp" style="font-size: 1.05em; color: #A1535A">&amp;</span> Tuệ Anh</h1>
+      <svg class="dr dr-auto" aria-hidden="true" viewBox="0 0 240 24" style="width: 34cqw; height: auto" fill="none" stroke="#A97C72" stroke-width="1.2"><path pathLength="1" d="M4 12H92C102 12 104 5 111 6"></path><path pathLength="1" d="M236 12H148C138 12 136 19 129 18"></path><path pathLength="1" d="M120 3l9 9-9 9-9-9z"></path></svg>
+      <p class="uc e3" style="margin: 0; font-weight: 500; font-size: max(16px, 4.6cqw); letter-spacing: .26em; color: #4A1E22">03 · 01 · 2027</p>
+      <div class="e4" style="width: 100%; display: flex; flex-direction: column; align-items: center; gap: 2cqw; margin-top: 1.4cqw">
+        <label for="guestName" style="font: italic 500 max(14px, 3.7cqw)/1.35 'Cormorant Garamond', Georgia, serif; color: #4A1E22">{{ t.coverLabel }}</label>
+        <input id="guestName" class="uline" type="text" autocomplete="name" placeholder="{{ t.coverPh }}" value="{{ guest }}" onChange="{{ onGuest }}" onInput="{{ onGuest }}" onKeyDown="{{ onKey }}">
+        <sc-if value="{{ err }}" hint-placeholder-val="{{ false }}">
+          <p role="alert" style="margin: 0; font: 600 max(14px, 3.5cqw)/1.3 'Cormorant Garamond', Georgia, serif; color: #8E2A33">{{ t.coverErr }}</p>
+        </sc-if>
+        <button type="button" class="btn" onClick="{{ openCard }}" style="margin-top: 3.5cqw">{{ t.coverBtn }}</button>
+      </div>
+    </div>
+  </div>
+</section>
+</sc-if>
+
+<!-- ================= THE BOOK ================= -->
+<sc-if value="{{ opened }}" hint-placeholder-val="{{ false }}">
+<main style="position: relative">
+
+<sc-if value="{{ showDoors }}" hint-placeholder-val="{{ false }}">
+  <div class="doors" aria-hidden="true" style="position: fixed; inset: 0; z-index: 80; perspective: 2200px; pointer-events: none">
+    <div class="door-l stripes" style="position: absolute; top: 0; bottom: 0; left: 0; width: 50%; box-shadow: inset -1px 0 0 #C1A386, inset -6px 0 0 #FDF8F2, inset -7px 0 0 rgba(190,160,132,.6)"></div>
+    <div class="door-r stripes" style="position: absolute; top: 0; bottom: 0; right: 0; width: 50%; box-shadow: inset 1px 0 0 #C1A386, inset 6px 0 0 #FDF8F2, inset 7px 0 0 rgba(190,160,132,.6)"></div>
+    <div class="door-seal">
+      <span class="seal-glow"></span>
+      <svg class="seal-ring" viewBox="0 0 300 300">
+        <defs><path id="sealRing" d="M150,150 m-128,0 a128,128 0 1,1 256,0 a128,128 0 1,1 -256,0"></path></defs>
+        <circle cx="150" cy="150" r="146" fill="none" stroke="#B08A55" stroke-width="1"></circle>
+        <circle cx="150" cy="150" r="141" fill="none" stroke="#B08A55" stroke-width=".6" stroke-dasharray="1 5"></circle>
+        <text style="font: 500 14px 'Cormorant Unicase', 'Cormorant Garamond', serif; letter-spacing: 4px; fill: #8A6A3E"><textPath href="#sealRing" textLength="790" lengthAdjust="spacing">MINH HOÀNG ♡ TUỆ ANH ♡ 03 · 01 · 2027 ♡ </textPath></text>
+      </svg>
+      <div class="seal-core">
+        <img class="seal-bow" src="assets/bfdae63c31b81bab7e05d2fe092a7323.png" alt="">
+        <span class="seal-mono uc"><span>Minh Hoàng</span><span class="amp">&amp;</span><span>Tuệ Anh</span></span>
+        <svg class="seal-line dr dr-auto" viewBox="0 0 160 20" fill="none" stroke="#B08A55" stroke-width="1"><path pathLength="1" d="M4 10H62C68 10 70 4 76 5"></path><path pathLength="1" d="M156 10H98C92 10 90 16 84 15"></path><path pathLength="1" d="M80 3.5c-2.4-3-7-1.4-7 2.1 0 3.6 7 7.4 7 7.4s7-3.8 7-7.4c0-3.5-4.6-5.1-7-2.1z"></path></svg>
+        <span class="seal-date uc">03 · 01 · 2027</span>
+      </div>
+    </div>
+  </div>
+  <div class="burst" aria-hidden="true">
+    <img src="assets/bfdae63c31b81bab7e05d2fe092a7323.png" alt="" style="left: 6%; width: 40px; animation-delay: .7s; --dx: 40px; --rot: 380deg">
+    <img src="assets/bfdae63c31b81bab7e05d2fe092a7323.png" alt="" style="left: 14%; width: 26px; animation-delay: 1.1s; --dx: -30px; --rot: -300deg">
+    <img src="assets/bfdae63c31b81bab7e05d2fe092a7323.png" alt="" style="left: 21%; width: 34px; animation-delay: .8s; --dx: 60px; --rot: 460deg">
+    <img src="assets/bfdae63c31b81bab7e05d2fe092a7323.png" alt="" style="left: 29%; width: 46px; animation-delay: 1.3s; --dx: -50px; --rot: 340deg">
+    <img src="assets/bfdae63c31b81bab7e05d2fe092a7323.png" alt="" style="left: 36%; width: 28px; animation-delay: .9s; --dx: 30px; --rot: -420deg">
+    <img src="assets/bfdae63c31b81bab7e05d2fe092a7323.png" alt="" style="left: 44%; width: 38px; animation-delay: 1.5s; --dx: -20px; --rot: 300deg">
+    <img src="assets/bfdae63c31b81bab7e05d2fe092a7323.png" alt="" style="left: 51%; width: 30px; animation-delay: 1s; --dx: 50px; --rot: -360deg">
+    <img src="assets/bfdae63c31b81bab7e05d2fe092a7323.png" alt="" style="left: 58%; width: 44px; animation-delay: .75s; --dx: -40px; --rot: 440deg">
+    <img src="assets/bfdae63c31b81bab7e05d2fe092a7323.png" alt="" style="left: 65%; width: 26px; animation-delay: 1.4s; --dx: 20px; --rot: -320deg">
+    <img src="assets/bfdae63c31b81bab7e05d2fe092a7323.png" alt="" style="left: 72%; width: 36px; animation-delay: .85s; --dx: -60px; --rot: 400deg">
+    <img src="assets/bfdae63c31b81bab7e05d2fe092a7323.png" alt="" style="left: 79%; width: 30px; animation-delay: 1.2s; --dx: 40px; --rot: -380deg">
+    <img src="assets/bfdae63c31b81bab7e05d2fe092a7323.png" alt="" style="left: 86%; width: 42px; animation-delay: .95s; --dx: -30px; --rot: 360deg">
+    <img src="assets/bfdae63c31b81bab7e05d2fe092a7323.png" alt="" style="left: 93%; width: 28px; animation-delay: 1.35s; --dx: 30px; --rot: -440deg">
+  </div>
+</sc-if>
+
+<!-- ===== I. TITLE PAGE ===== -->
+<section data-prog="" class="stripes hero" style="position: relative; min-height: 100vh; display: flex; align-items: center; padding: 70px 4px calc(clamp(86px, 13vh, 150px) + 96px); overflow: hidden">
+  <div class="cover-parade" aria-hidden="true">
+    <div class="parade-loop" style="animation-delay: -12s">
+      <img class="bob" src="assets/049d9bab4662b5b735cb6a69b3caac78.png" alt="">
+      <img class="bob" src="assets/049d9bab4662b5b735cb6a69b3caac78.png" alt="">
+      <img class="bob" src="assets/049d9bab4662b5b735cb6a69b3caac78.png" alt="">
+      <img class="bob" src="assets/049d9bab4662b5b735cb6a69b3caac78.png" alt="">
+    </div>
+    <div style="position: absolute; left: 0; right: 0; bottom: 6px; height: 1px; background: rgba(176,138,85,.45)"></div>
+  </div>
+  <div style="width: 100%; max-width: 1160px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 48px 52px">
+    <div class="par-a hero-stage" style="flex: 0 1 auto; width: min(580px, 100%)">
+      <div class="h-card" style="position: relative; width: 100%; aspect-ratio: 1150 / 2048; box-shadow: 0 50px 90px rgba(110,80,70,.24)">
+        <img src="assets/c59b07dd2d420055e8125e28898713ab.jpg" alt="" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block">
+        <div class="sway-sm" style="position: absolute; left: 3%; width: 94%; top: 21%">
+          <span aria-hidden="true" style="position: absolute; left: 50%; bottom: 100%; width: 1px; height: 120px; background: linear-gradient(180deg, rgba(169,124,114,0), #A97C72)"></span>
+          <div style="position: relative; background: #FEF9F6; padding: 3%; border: 1px solid #D7C2AC; box-shadow: inset 0 0 0 5px #FEF9F6, inset 0 0 0 6px rgba(190,160,132,.55), 0 26px 50px rgba(120,50,56,.3)">
+            <img src="assets/aa463f8d96cb5098ec09d44f3bd810ba.jpg" alt="Minh Hoàng và Tuệ Anh trước bức tường đỏ" style="display: block; width: 100%; height: auto">
+          </div>
+          <img src="assets/bfdae63c31b81bab7e05d2fe092a7323.png" alt="" aria-hidden="true" style="position: absolute; top: -9%; left: 50%; width: 48%; margin-left: -24%; height: auto">
+        </div>
+      </div>
+    </div>
+
+    <div class="par-b" style="flex: 0 1 390px; min-width: 0; max-width: 390px">
+      <div class="h1" style="position: relative; background: rgba(254,249,246,.94); border: 1px solid #D7C2AC; border-radius: 250px 250px 8px 8px; padding: 92px clamp(22px, 5vw, 46px) 48px; box-shadow: 0 36px 70px rgba(110,80,70,.18); display: flex; flex-direction: column; align-items: center; gap: 18px; text-align: center">
+        <div aria-hidden="true" style="position: absolute; inset: 9px; border: 1px solid rgba(190,160,132,.45); border-radius: 241px 241px 3px 3px; pointer-events: none"></div>
+        <img class="floaty" src="assets/bfdae63c31b81bab7e05d2fe092a7323.png" alt="" aria-hidden="true" style="position: absolute; top: -30px; left: 50%; width: 120px; margin-left: -60px; height: auto">
+        <p style="position: relative; margin: 0; font: italic 400 clamp(19px, 1.9vw, 23px)/1.4 'Cormorant Garamond', Georgia, serif; color: #7A2E36">{{ t.heroOnce }}</p>
+        <h2 class="uc" style="position: relative; margin: 0; font-weight: 300; font-size: clamp(32px, min(10vw, 3.6vw + 14px), 60px); line-height: .98; letter-spacing: .02em; color: #4A1E22">
+          <span class="ln"><span class="ch" style="animation-delay: 1.45s">M</span><span class="ch" style="animation-delay: 1.5s">i</span><span class="ch" style="animation-delay: 1.55s">n</span><span class="ch" style="animation-delay: 1.6s">h</span><span class="ch" style="animation-delay: 1.62s">&nbsp;</span><span class="ch" style="animation-delay: 1.65s">H</span><span class="ch" style="animation-delay: 1.7s">o</span><span class="ch" style="animation-delay: 1.75s">à</span><span class="ch" style="animation-delay: 1.8s">n</span><span class="ch" style="animation-delay: 1.85s">g</span></span>
+          <span class="ln"><span class="amp amp-in" style="font-size: 1.05em; color: #A1535A">&amp;</span></span>
+          <span class="ln"><span class="ch" style="animation-delay: 2.0s">T</span><span class="ch" style="animation-delay: 2.05s">u</span><span class="ch" style="animation-delay: 2.1s">ệ</span><span class="ch" style="animation-delay: 2.12s">&nbsp;</span><span class="ch" style="animation-delay: 2.15s">A</span><span class="ch" style="animation-delay: 2.2s">n</span><span class="ch" style="animation-delay: 2.25s">h</span></span>
+        </h2>
+        <svg class="dr dr-late" aria-hidden="true" viewBox="0 0 240 24" style="width: 190px; height: 20px" fill="none" stroke="#A97C72" stroke-width="1.2"><path pathLength="1" d="M4 12H92C102 12 104 5 111 6"></path><path pathLength="1" d="M236 12H148C138 12 136 19 129 18"></path><path pathLength="1" d="M120 3l9 9-9 9-9-9z"></path></svg>
+        <p class="h5" style="margin: 0; font: 600 13px/1.6 'Cormorant Garamond', Georgia, serif; letter-spacing: .4em; text-transform: uppercase; color: #8E2A33">{{ t.heroKicker }}</p>
+        <div class="h6" style="display: flex; flex-direction: column; align-items: center; gap: 8px">
+          <p class="uc" style="margin: 0; font-weight: 400; font-size: clamp(26px, 2.4vw, 34px); line-height: 1; letter-spacing: .1em; white-space: nowrap; color: #4A1E22">03 · 01 · 2027</p>
+          <p style="margin: 0; font: italic 400 19px/1.5 'Cormorant Garamond', Georgia, serif; color: #6A2E33">{{ t.heroDay }}</p>
+        </div>
+        <p class="uc h7" style="margin: 0; font-weight: 500; font-size: 18px; letter-spacing: .18em; color: #4A1E22">Trống Đồng Palace · {{ t.hanoi }}</p>
+      </div>
+    </div>
+  </div>
+  <a href="#loi-tua" class="h8" style="position: absolute; z-index: 4; left: 50%; bottom: calc(clamp(86px, 13vh, 150px) + 10px); transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; gap: 10px; text-decoration: none; font: 600 12px/1 'Cormorant Garamond', Georgia, serif; letter-spacing: .34em; text-transform: uppercase; color: #6A2E33">
+    {{ t.turnPage }}
+    <span style="display: block; width: 1px; height: 46px; background: rgba(74,30,34,.15); position: relative; overflow: hidden"><span class="cue-line" style="position: absolute; inset: 0; background: #B5474C"></span></span>
+  </a>
+</section>
+
+<!-- ===== II. PROLOGUE ===== -->
+<section id="loi-tua" class="pat-bows" style="position: relative; padding: 150px 24px 150px">
+  <div aria-hidden="true" style="position: absolute; inset: 0; background: radial-gradient(70% 60% at 50% 50%, rgba(253,250,247,.96) 40%, rgba(253,250,247,.7) 100%)"></div>
+  <div style="position: relative; max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 30px">
+    <p data-rv="fade" style="margin: 0; font: 600 13px/1.6 'Cormorant Garamond', Georgia, serif; letter-spacing: .44em; text-transform: uppercase; color: #AE4F66">{{ t.prologueLabel }}</p>
+    <svg data-rv="draw" class="dr" aria-hidden="true" viewBox="0 0 240 24" style="width: 220px; height: 22px" fill="none" stroke="#B08A55" stroke-width="1"><path pathLength="1" d="M4 12H92C102 12 104 5 111 6"></path><path pathLength="1" d="M236 12H148C138 12 136 19 129 18"></path><path pathLength="1" d="M120 3l9 9-9 9-9-9z"></path></svg>
+    <p data-rv="blur" style="margin: 0; font: 400 clamp(21px, 2.3vw, 27px)/1.75 'Cormorant Garamond', Georgia, serif; color: #4A1E22; text-align: justify; text-align-last: left; hyphens: manual">
+      <span class="uc" style="float: left; font-weight: 400; font-size: 4.6em; line-height: .78; margin: .08em .12em 0 0; color: #B4636A">{{ t.p0 }}</span>{{ t.p1 }}<em class="uc" style="font-style: normal; color: #B5474C">{{ t.w1 }}</em>{{ t.p2 }}<em class="uc" style="font-style: normal; color: #B5474C">{{ t.w2 }}</em>{{ t.p3 }}
+    </p>
+  </div>
+</section>
+
+<!-- ===== III. INVITATION SPREAD ===== -->
+<section style="position: relative; background: linear-gradient(180deg, #FBF6F1 0%, #F2EBE4 30%, #F2EBE4 70%, #FBF6F1 100%); padding: 120px 18px 150px; overflow: hidden">
+  <div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 60px">
+    <div data-rv="lines" style="display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center">
+      <p style="margin: 0; font: 600 13px/1.6 'Cormorant Garamond', Georgia, serif; letter-spacing: .44em; text-transform: uppercase; color: #AE4F66">{{ t.invLabel }}</p>
+      <p style="margin: 0; max-width: 620px; font: italic 400 clamp(20px, 2.2vw, 26px)/1.5 'Cormorant Garamond', Georgia, serif; color: #4A1E22">{{ t.announce }}</p>
+    </div>
+
+    <div class="inv" style="width: 100%">
+      <div class="fam-l" data-rv="left" style="display: flex; flex-direction: column; gap: 8px">
+        <p style="margin: 0 0 6px; font: 600 12px/1.6 'Cormorant Garamond', Georgia, serif; letter-spacing: .38em; text-transform: uppercase; color: #AE4F66">{{ t.groomFam }}</p>
+        <p style="margin: 0; font: 400 clamp(19px, 1.8vw, 23px)/1.4 'Cormorant Garamond', Georgia, serif">{{ t.mrs }} Nguyễn Thị Nhàn</p>
+        <span style="width: 48px; height: 1px; background: #B08A55; margin: 14px 0"></span>
+        <p style="margin: 0; font: italic 400 17px/1.4 'Cormorant Garamond', Georgia, serif; color: #8A3A40">{{ t.groomRole }}</p>
+        <p class="fullname">Nguyễn Thái Minh Hoàng</p>
+      </div>
+
+      <div class="card-cell" data-rv="zoom">
+        <div class="card">
+          <img src="assets/384cc910d144d24557b84627e814e84d.png" alt="" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block">
+          <div style="position: absolute; left: 18%; right: 18%; top: 29%; bottom: 14%; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: .9cqw">
+            <p style="margin: 0; font: 600 2.8cqw/1.45 'Cormorant Garamond', Georgia, serif; letter-spacing: .18em; text-transform: uppercase; color: #AE4F66">{{ t.cardPre }}</p>
+            <p style="margin: 0; font: italic 400 6.8cqw/1.12 'Cormorant Garamond', Georgia, serif; color: #A1535A; overflow-wrap: anywhere">{{ guestShow }}</p>
+            <sc-if value="{{ t.hasPost }}" hint-placeholder-val="{{ false }}"><p style="margin: 0; font: italic 400 3.6cqw/1.3 'Cormorant Garamond', Georgia, serif; color: #4A1E22">{{ t.cardPost }}</p></sc-if>
+            <p style="margin: 0; font: italic 400 3.6cqw/1.35 'Cormorant Garamond', Georgia, serif; color: #4A1E22">{{ t.cardTo }}</p>
+            <p class="uc" style="margin: .6cqw 0 0; font-weight: 400; font-size: 5.4cqw; line-height: 1.05; color: #4A1E22">Minh Hoàng<br><span class="amp" style="color: #B4636A; font-size: 1.1em">&amp;</span><br>Tuệ Anh</p>
+            <span style="width: 12cqw; height: 1px; background: #B08A55; margin: 1cqw 0"></span>
+            <p class="uc" style="margin: 0; font-weight: 400; font-size: 3.8cqw; letter-spacing: .14em; color: #4A1E22">{{ t.cardTime }}</p>
+            <p class="uc" style="margin: 0; font-weight: 300; font-size: 6cqw; line-height: 1; letter-spacing: .1em; color: #4A1E22">03 · 01 · 2027</p>
+            <p style="margin: 0; font: italic 400 3.2cqw/1.35 'Cormorant Garamond', Georgia, serif; color: #6A2E33">{{ t.lunar }}</p>
+            <p class="uc" style="margin: 1cqw 0 0; font-weight: 500; font-size: 4cqw; letter-spacing: .1em; color: #4A1E22">Trống Đồng Palace</p>
+            <p style="margin: 0; font: 400 3.2cqw/1.35 'Cormorant Garamond', Georgia, serif; color: #4A1E22">{{ t.address }}</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="fam-r" data-rv="right" style="display: flex; flex-direction: column; gap: 8px">
+        <p style="margin: 0 0 6px; font: 600 12px/1.6 'Cormorant Garamond', Georgia, serif; letter-spacing: .38em; text-transform: uppercase; color: #AE4F66">{{ t.brideFam }}</p>
+        <p style="margin: 0; font: 400 clamp(19px, 1.8vw, 23px)/1.4 'Cormorant Garamond', Georgia, serif">{{ t.mr }} Nguyễn Đăng Đệ</p>
+        <p style="margin: 0; font: 400 clamp(19px, 1.8vw, 23px)/1.4 'Cormorant Garamond', Georgia, serif">{{ t.mrs }} Lê Thị Hồng Lam</p>
+        <span style="width: 48px; height: 1px; background: #B08A55; margin: 14px 0"></span>
+        <p style="margin: 0; font: italic 400 17px/1.4 'Cormorant Garamond', Georgia, serif; color: #8A3A40">{{ t.brideRole }}</p>
+        <p class="fullname">Nguyễn Tuệ Anh</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== IV. STORY OF US (swipe sideways, chapter by chapter) ===== -->
+<section class="hs-sec" style="position: relative; background: radial-gradient(70% 60% at 50% 0%, #F8E9EA 0%, rgba(248,233,234,0) 70%), #FBF6F1; padding: 96px 0 84px; overflow: hidden">
+  <div data-rv="lines" style="display: flex; flex-direction: column; align-items: center; gap: 14px; padding: 0 20px; text-align: center">
+    <p style="margin: 0; font: 600 12px/1.6 'Cormorant Garamond', Georgia, serif; letter-spacing: .44em; text-transform: uppercase; color: #AE4F66">{{ t.storyLabel }}</p>
+    <div style="display: flex; align-items: center; gap: 14px">
+      <button type="button" class="dotn {{ c0 }}" aria-label="{{ t.chapter }} 1" onClick="{{ go0 }}">i</button><span style="width: 36px; height: 1px; background: rgba(176,138,85,.5)"></span>
+      <button type="button" class="dotn {{ c1 }}" aria-label="{{ t.chapter }} 2" onClick="{{ go1 }}">ii</button><span style="width: 36px; height: 1px; background: rgba(176,138,85,.5)"></span>
+      <button type="button" class="dotn {{ c2 }}" aria-label="{{ t.chapter }} 3" onClick="{{ go2 }}">iii</button>
+    </div>
+  </div>
+
+  <div class="hs" data-hs="" tabindex="0" aria-label="{{ t.storyLabel }}">
+    <article class="hs-card {{ c0 }}">
+      <div class="art">
+        <div class="ring"><span style="left: 50%; top: -5px; margin-left: -5px"></span></div>
+        <div class="disc"><img src="assets/8f92f95a9adc7eff9e22590ebb9424a6.png" alt="{{ t.alt1 }}" style="width: 74%"></div>
+      </div>
+      <div class="tx">
+        <p class="uc hs-num">{{ t.chapter }} i</p>
+        <h3 class="uc hs-title">{{ t.ch1t }}</h3>
+        <p class="hs-body">{{ t.ch1 }}</p>
+      </div>
+    </article>
+    <article class="hs-card {{ c1 }}">
+      <div class="art">
+        <div class="ring"><span style="left: 50%; bottom: -5px; margin-left: -5px"></span></div>
+        <div class="disc"><img src="assets/02d6500857c1a3d12381da5915cc207c.png" alt="{{ t.alt2 }}" style="width: 70%"></div>
+      </div>
+      <div class="tx">
+        <p class="uc hs-num">{{ t.chapter }} ii</p>
+        <h3 class="uc hs-title">{{ t.ch2t }}</h3>
+        <p class="hs-body">{{ t.ch2 }}</p>
+      </div>
+    </article>
+    <article class="hs-card {{ c2 }}">
+      <div class="art">
+        <div class="ring"><span style="top: 50%; right: -5px; margin-top: -5px"></span></div>
+        <div class="disc"><img src="assets/aef3b1e4894a3d8fe2fdcb142a88b629.png" alt="{{ t.alt3 }}" style="width: 82%"></div>
+      </div>
+      <div class="tx">
+        <p class="uc hs-num">{{ t.chapter }} iii</p>
+        <h3 class="uc hs-title">{{ t.ch3t }}</h3>
+        <p class="hs-body">{{ t.ch3 }}</p>
+      </div>
+    </article>
+  </div>
+
+  <div style="display: flex; align-items: center; justify-content: center; gap: 18px; padding: 0 20px">
+    <button type="button" class="hs-arrow" aria-label="{{ t.prevCh }}" onClick="{{ goPrev }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></button>
+    <span class="hs-hint">{{ t.swipeHint }}</span>
+    <button type="button" class="hs-arrow" aria-label="{{ t.nextCh }}" onClick="{{ goNext }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M9 5l7 7-7 7"></path></svg></button>
+  </div>
+</section>
+
+<!-- ===== V. INTERLUDE (reveals as it scrolls in, no pinning) ===== -->
+<section style="position: relative; background: #FBF6F1; padding: 70px 10px 80px; overflow: hidden">
+  <div class="pat-trellis" aria-hidden="true" style="position: absolute; inset: 0; opacity: .55"></div>
+  <div style="position: relative; display: flex; flex-direction: column; align-items: center">
+    <div class="kiss-frame" data-rv="iris" style="position: relative; width: min(94vw, 1180px, calc(82vh * 1.5)); width: min(94vw, 1180px, calc(82svh * 1.5)); aspect-ratio: 3 / 2; background: #FEF9F6; padding: 6px; border: 1px solid #D7C2AC; box-shadow: inset 0 0 0 5px #FEF9F6, inset 0 0 0 6px rgba(190,160,132,.55), 0 30px 60px rgba(110,80,70,.18)">
+      <img src="assets/6c6f3e0c5359156601b953b85416dfae.jpg" alt="Minh Hoàng hôn Tuệ Anh dưới chiếc ô giấy trước nhà cổ" style="display: block; width: 100%; height: 100%; object-fit: contain">
+    </div>
+    <p data-rv="up" style="position: relative; z-index: 2; margin: -28px 0 0; max-width: 760px; text-align: center; font: italic 400 clamp(20px, 2.4vw, 32px)/1.25 'Cormorant Garamond', Georgia, serif; color: #4A1E22; background: rgba(251,247,241,.95); padding: 8px 24px; border-radius: 999px; box-shadow: 0 10px 30px rgba(110,80,70,.12)">{{ t.interlude }}</p>
+  </div>
+</section>
+
+<!-- ===== VI. THE WEDDING DAY ===== -->
+<section class="pat-damask" style="position: relative; padding: 0 22px 150px; overflow: hidden">
+  <div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(251,246,241,.95) 0%, rgba(251,246,241,.72) 30%, rgba(251,246,241,.72) 80%, rgba(251,246,241,.95) 100%)"></div>
+  <div style="position: relative; display: flex; flex-direction: column; align-items: center">
+    <img class="sway" src="assets/4662b3c6151ee4624b1a574d7f651cb6.png" alt="" aria-hidden="true" style="width: min(230px, 52vw); height: auto; margin-top: -2px">
+    <div data-rv="lines" style="display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center; margin: 26px 0 90px">
+      <p style="margin: 0; font: 600 13px/1.6 'Cormorant Garamond', Georgia, serif; letter-spacing: .44em; text-transform: uppercase; color: #AE4F66">{{ t.tlLabel }}</p>
+      <h2 class="uc" style="margin: 0; font-weight: 300; font-size: clamp(42px, 5.6vw, 76px); line-height: 1; color: #4A1E22">{{ t.tlTitle }}</h2>
+      <p style="margin: 0; font: italic 400 21px/1.5 'Cormorant Garamond', Georgia, serif; color: #6A2E33">{{ t.tlSub }}</p>
+    </div>
+  </div>
+
+  <div class="tl" data-fill="" style="max-width: 1060px; margin: 0 auto">
+    <div class="tl-line"><div class="tl-fill"></div></div>
+
+    <div class="tl-item" data-rv="fade">
+      <div class="tl-art" data-rv="left"><img src="assets/450d8e05d71602ba7602d96d11dd2d95.png" alt="" aria-hidden="true" style="width: min(360px, 100%); height: auto"></div>
+      <div class="tl-node"><svg class="tl-heart" viewBox="0 0 24 22" aria-hidden="true"><path class="h-out" d="M12 20S2 13.6 2 7.2A5 5 0 0 1 12 5a5 5 0 0 1 10 2.2C22 13.6 12 20 12 20z"></path><path class="h-in" d="M12 20S2 13.6 2 7.2A5 5 0 0 1 12 5a5 5 0 0 1 10 2.2C22 13.6 12 20 12 20z"></path></svg></div>
+      <div class="tl-text" data-rv="right">
+        <p class="uc" style="margin: 0; font-weight: 300; font-size: clamp(48px, 5vw, 68px); line-height: 1; color: #B4636A">17:30</p>
+        <p class="uc" style="margin: 0; font-weight: 400; font-size: clamp(22px, 2.2vw, 28px); line-height: 1.2; color: #4A1E22">{{ t.tl1 }}</p>
+      </div>
+    </div>
+
+    <div class="tl-item rev" data-rv="fade">
+      <div class="tl-art" data-rv="right"><img src="assets/8f17326565cb240a2c71281fdfa91f6b.png" alt="" aria-hidden="true" style="width: min(330px, 100%); height: auto"></div>
+      <div class="tl-node"><svg class="tl-heart" viewBox="0 0 24 22" aria-hidden="true"><path class="h-out" d="M12 20S2 13.6 2 7.2A5 5 0 0 1 12 5a5 5 0 0 1 10 2.2C22 13.6 12 20 12 20z"></path><path class="h-in" d="M12 20S2 13.6 2 7.2A5 5 0 0 1 12 5a5 5 0 0 1 10 2.2C22 13.6 12 20 12 20z"></path></svg></div>
+      <div class="tl-text" data-rv="left">
+        <p class="uc" style="margin: 0; font-weight: 300; font-size: clamp(48px, 5vw, 68px); line-height: 1; color: #B4636A">18:00</p>
+        <p class="uc" style="margin: 0; font-weight: 400; font-size: clamp(22px, 2.2vw, 28px); line-height: 1.2; color: #4A1E22">{{ t.tl2 }}</p>
+      </div>
+    </div>
+
+    <div class="tl-item" data-rv="fade">
+      <div class="tl-art" data-rv="left"><img src="assets/6f118347cf3990841f2fc2b7c33a78dc.png" alt="" aria-hidden="true" style="width: min(360px, 100%); height: auto"></div>
+      <div class="tl-node"><svg class="tl-heart" viewBox="0 0 24 22" aria-hidden="true"><path class="h-out" d="M12 20S2 13.6 2 7.2A5 5 0 0 1 12 5a5 5 0 0 1 10 2.2C22 13.6 12 20 12 20z"></path><path class="h-in" d="M12 20S2 13.6 2 7.2A5 5 0 0 1 12 5a5 5 0 0 1 10 2.2C22 13.6 12 20 12 20z"></path></svg></div>
+      <div class="tl-text" data-rv="right">
+        <p class="uc" style="margin: 0; font-weight: 300; font-size: clamp(48px, 5vw, 68px); line-height: 1; color: #B4636A">18:30</p>
+        <p class="uc" style="margin: 0; font-weight: 400; font-size: clamp(22px, 2.2vw, 28px); line-height: 1.2; color: #4A1E22">{{ t.tl3 }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== VII. ALBUM ===== -->
+<section style="background: linear-gradient(180deg, #FBF6F1, #F2EBE4); padding: 130px 18px 140px">
+  <div style="max-width: 1180px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px">
+    <div data-rv="lines" style="display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center; margin-bottom: 60px">
+      <p style="margin: 0; font: 600 13px/1.6 'Cormorant Garamond', Georgia, serif; letter-spacing: .44em; text-transform: uppercase; color: #AE4F66">{{ t.albumLabel }}</p>
+      <h2 class="uc" style="margin: 0; font-weight: 300; font-size: clamp(42px, 5.6vw, 76px); line-height: 1; color: #4A1E22">{{ t.albumTitle }}</h2>
+    </div>
+
+    <div class="alb">
+      <div class="big" data-rv="mask"><button type="button" class="tile" onClick="{{ o0 }}" aria-label="{{ t.view }} 1"><span class="hov"><img src="assets/92e9fba1636aad6b4769fbb416db390e.jpg" alt="Cô dâu chú rể cụng ly nước trên phố cổ" loading="lazy"></span></button></div>
+      <div class="sm" data-rv="mask" style="transition-delay: .15s"><button type="button" class="tile" onClick="{{ o1 }}" aria-label="{{ t.view }} 2"><span class="hov"><img src="assets/92895a130c9ead0b05765a508900ac28.jpg" alt="Cô dâu tựa vai chú rể cười rạng rỡ" loading="lazy"></span></button></div>
+      <div class="sm" data-rv="mask" style="transition-delay: .3s"><button type="button" class="tile" onClick="{{ o2 }}" aria-label="{{ t.view }} 3"><span class="hov"><img src="assets/159eedae9478f253553ad5b968a96968.jpg" alt="Chú rể hôn má cô dâu cầm quạt" loading="lazy"></span></button></div>
+    </div>
+    <div class="alb rev">
+      <div class="big" data-rv="mask"><button type="button" class="tile" onClick="{{ o3 }}" aria-label="{{ t.view }} 4"><span class="hov"><img src="assets/121e2558345605c4481983d4385c2e8a.jpg" alt="Chú rể hôn tay cô dâu dưới chiếc ô giấy" loading="lazy"></span></button></div>
+      <div class="sm" data-rv="mask" style="transition-delay: .15s"><button type="button" class="tile" onClick="{{ o4 }}" aria-label="{{ t.view }} 5"><span class="hov"><img src="assets/72928e558d4890ec2e1d2208299a5026.jpg" alt="Cô dâu chú rể nắm tay trước cổng vàng treo đèn lồng" loading="lazy"></span></button></div>
+      <div class="sm" data-rv="mask" style="transition-delay: .3s"><button type="button" class="tile" onClick="{{ o5 }}" aria-label="{{ t.view }} 6"><span class="hov"><img src="assets/5f86a10cf5cb1c06643fe1cf05c3510e.jpg" alt="Cô dâu cầm ô giấy dưới giàn hoa giấy đỏ" loading="lazy"></span></button></div>
+    </div>
+    <div class="alb land">
+      <div class="ls" data-rv="mask"><button type="button" class="tile" onClick="{{ o6 }}" aria-label="{{ t.view }} 7"><span class="hov"><img src="assets/42c8e41c228c86edee8aff3357eba363.jpg" alt="Cô dâu chú rể nắm tay đi dọc bức tường cổ" loading="lazy"></span></button></div>
+      <div class="ls" data-rv="mask" style="transition-delay: .15s"><button type="button" class="tile" onClick="{{ o7 }}" aria-label="{{ t.view }} 8"><span class="hov"><img src="assets/04e6e1e47456d52187a40348cfd73842.jpg" alt="Cô dâu chú rể đứng trước nhà cổ" loading="lazy"></span></button></div>
+      <div class="ls" data-rv="mask" style="transition-delay: .3s"><button type="button" class="tile" onClick="{{ o8 }}" aria-label="{{ t.view }} 9"><span class="hov"><img src="assets/b60dc07953767dafd9ac361700f06536.jpg" alt="Cô dâu chú rể bước về phía nhau" loading="lazy"></span></button></div>
+    </div>
+    <div class="alb">
+      <div class="big" data-rv="mask"><button type="button" class="tile" onClick="{{ o9 }}" aria-label="{{ t.view }} 10"><span class="hov"><img src="assets/fb9e3a353063d84fa7350cc40c195e89.jpg" alt="Cô dâu giơ cao chiếc ô giấy trước Chùa Cầu" loading="lazy"></span></button></div>
+      <div class="sm" data-rv="mask" style="transition-delay: .15s"><button type="button" class="tile" onClick="{{ o10 }}" aria-label="{{ t.view }} 11"><span class="hov"><img src="assets/a05b44bb5f62a0fdb2e4ab389f961890.jpg" alt="Chú rể ôm cô dâu dưới giàn hoa giấy hồng" loading="lazy"></span></button></div>
+      <div class="sm" data-rv="mask" style="transition-delay: .3s"><button type="button" class="tile" onClick="{{ o11 }}" aria-label="{{ t.view }} 12"><span class="hov"><img src="assets/1743170863f62b4dd98db1ae15b96462.jpg" alt="Cô dâu chú rể đeo kính dưới giàn hoa giấy tím" loading="lazy"></span></button></div>
+    </div>
+    <div class="alb rev">
+      <div class="big" data-rv="mask"><button type="button" class="tile" onClick="{{ o12 }}" aria-label="{{ t.view }} 13"><span class="hov"><img src="assets/5783211af5253fbd3be0e5a0f7bb732c.jpg" alt="Cô dâu chú rể đi trong con hẻm vàng" loading="lazy"></span></button></div>
+      <div class="sm" data-rv="mask" style="transition-delay: .15s"><button type="button" class="tile" onClick="{{ o13 }}" aria-label="{{ t.view }} 14"><span class="hov"><img src="assets/766423a407aaae19bf92bf397e2be159.jpg" alt="Cô dâu chú rể dạo bước trên phố cổ nhìn từ trên cao" loading="lazy"></span></button></div>
+      <div class="sm alb-note" data-rv="mask" style="transition-delay: .3s">
+        <img src="assets/bfdae63c31b81bab7e05d2fe092a7323.png" alt="" aria-hidden="true" style="width: 46%; height: auto">
+        <p class="uc" style="margin: 0; font-weight: 400; font-size: clamp(18px, 2vw, 26px); line-height: 1.15; color: #4A1E22">Minh Hoàng<br><span class="amp" style="color: #A1535A">&amp;</span><br>Tuệ Anh</p>
+        <span style="width: 40px; height: 1px; background: #B08A55"></span>
+        <p class="uc" style="margin: 0; font-weight: 500; font-size: 14px; letter-spacing: .24em; color: #6A2E33">03 · 01 · 2027</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== VIII. VENUE ===== -->
+<section class="stripes" style="padding: 70px 10px 120px">
+  <div class="venue-row">
+  <div class="venue-card" data-rv="page">
+    <img src="assets/43841628e22b216bebc0f6790021a17e.png" alt="" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block">
+    <div data-rv="lines" style="position: absolute; left: 25%; right: 25%; top: 18%; bottom: 25%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2.6cqw; text-align: center">
+      <p style="margin: 0; font: 600 max(11px, 2.6cqw)/1.5 'Cormorant Garamond', Georgia, serif; letter-spacing: .16em; text-transform: uppercase; color: #8E2A33">{{ t.venueLabel }}</p>
+      <h2 class="uc" style="margin: 0; font-weight: 400; font-size: max(26px, 7.6cqw); line-height: 1.02; color: #4A1E22">Trống Đồng<br>Palace</h2>
+      <svg aria-hidden="true" viewBox="0 0 24 22" style="width: max(18px, 4.6cqw); height: auto" fill="none" stroke="#A97C72" stroke-width="1.4"><path d="M12 20S2 13.6 2 7.2A5 5 0 0 1 12 5a5 5 0 0 1 10 2.2C22 13.6 12 20 12 20z"></path></svg>
+      <p style="margin: 0; font: 500 max(14px, 3.9cqw)/1.4 'Cormorant Garamond', Georgia, serif; color: #4A1E22">{{ t.address }}</p>
+      <p class="uc" style="margin: 1cqw 0 0; font-weight: 500; font-size: max(20px, 5.6cqw); line-height: 1.25; letter-spacing: .04em; color: #A1535A; white-space: pre-line">{{ t.venueWhen }}</p>
+      <a class="btn btn-line" style="margin-top: 5cqw" href="https://www.google.com/maps/search/?api=1&amp;query=Tr%E1%BB%91ng%20%C4%90%E1%BB%93ng%20Palace%202%20L%C3%A3ng%20Y%C3%AAn%20Hai%20B%C3%A0%20Tr%C6%B0ng%20H%C3%A0%20N%E1%BB%99i" target="_blank" rel="noopener">{{ t.directions }}</a>
+    </div>
+  </div>
+
+  <a class="mapcard" data-rv="up" href="https://www.google.com/maps/search/?api=1&amp;query=Tr%E1%BB%91ng%20%C4%90%E1%BB%93ng%20Palace%202%20L%C3%A3ng%20Y%C3%AAn%20Hai%20B%C3%A0%20Tr%C6%B0ng%20H%C3%A0%20N%E1%BB%99i" target="_blank" rel="noopener" aria-label="{{ t.mapAria }}">
+    <span class="map-art" aria-hidden="true">
+      <svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" style="position: absolute; inset: 0; width: 100%; height: 100%" fill="none">
+        <rect width="400" height="400" fill="#F2EDE5"></rect>
+        <g fill="#E9E1D5">
+          <rect x="-10" y="-10" width="88" height="70" rx="4"></rect><rect x="92" y="-10" width="96" height="62" rx="4"></rect><rect x="200" y="-10" width="62" height="74" rx="4"></rect>
+          <rect x="-10" y="76" width="60" height="84" rx="4"></rect><rect x="64" y="70" width="74" height="58" rx="4"></rect><rect x="152" y="66" width="58" height="62" rx="4"></rect>
+          <rect x="-10" y="176" width="74" height="72" rx="4"></rect><rect x="78" y="144" width="70" height="66" rx="4"></rect><rect x="162" y="144" width="40" height="34" rx="4"></rect>
+          <rect x="-10" y="262" width="86" height="62" rx="4"></rect><rect x="90" y="226" width="64" height="78" rx="4"></rect><rect x="168" y="232" width="54" height="52" rx="4"></rect>
+          <rect x="-10" y="338" width="104" height="72" rx="4"></rect><rect x="108" y="318" width="86" height="92" rx="4"></rect><rect x="206" y="298" width="44" height="112" rx="4"></rect>
+        </g>
+        <g fill="#F7F3EC">
+          <rect x="8" y="8" width="18" height="14"></rect><rect x="36" y="20" width="22" height="16"></rect><rect x="108" y="12" width="26" height="18"></rect><rect x="150" y="26" width="20" height="14"></rect>
+          <rect x="80" y="86" width="20" height="16"></rect><rect x="110" y="98" width="18" height="14"></rect><rect x="8" y="104" width="24" height="18"></rect><rect x="94" y="160" width="22" height="18"></rect>
+          <rect x="10" y="196" width="22" height="16"></rect><rect x="104" y="248" width="24" height="20"></rect><rect x="12" y="280" width="20" height="16"></rect><rect x="126" y="340" width="28" height="20"></rect>
+        </g>
+        <path d="M160 66h50v62h-50z" fill="#DCE3CF"></path>
+        <circle cx="182" cy="94" r="9" fill="#CFDABF"></circle>
+        <path d="M330 -20C318 60 336 120 322 190S300 300 318 420" stroke="#CDDADB" stroke-width="88" stroke-linecap="round"></path>
+        <path d="M330 -20C318 60 336 120 322 190S300 300 318 420" stroke="#C2D2D4" stroke-width="1" stroke-dasharray="2 6" transform="translate(-18 0)"></path>
+        <path d="M266 -20C258 80 270 140 262 200S250 320 260 420" stroke="#E2D7C8" stroke-width="16"></path>
+        <path d="M266 -20C258 80 270 140 262 200S250 320 260 420" stroke="#FFFFFF" stroke-width="12"></path>
+        <path d="M-10 136L264 132M-10 220L262 218" stroke="#E2D7C8" stroke-width="14"></path>
+        <path d="M-10 136L264 132M-10 220L262 218" stroke="#FFFFFF" stroke-width="10"></path>
+        <path d="M-10 66L262 64M-10 330L258 326M84 -10L58 420M150 -10L156 420M202 -10L210 300" stroke="#FFFFFF" stroke-width="6"></path>
+        <path d="M-10 30C60 60 120 110 210 128" stroke="#E2D7C8" stroke-width="11"></path>
+        <path d="M-10 30C60 60 120 110 210 128" stroke="#FFFFFF" stroke-width="7"></path>
+        <path d="M210 128L262 200" stroke="#FFFFFF" stroke-width="7"></path>
+        <g font-family="Cormorant Garamond, Georgia, serif" font-style="italic" fill="#8C7A68">
+          <text x="330" y="110" font-size="13" transform="rotate(84 330 110)" fill="#7D9598" letter-spacing="3">Sông Hồng</text>
+          <text x="262" y="300" font-size="10" transform="rotate(-87 262 300)">Nguyễn Khoái</text>
+          <text x="20" y="215" font-size="10">Trần Khát Chân</text>
+          <text x="18" y="131" font-size="10">Bạch Đằng</text>
+          <text x="40" y="52" font-size="10" transform="rotate(24 40 52)">Lò Đúc</text>
+          <text x="214" y="176" font-size="10" transform="rotate(54 214 176)" fill="#A1535A" font-weight="600">Lãng Yên</text>
+        </g>
+        <circle cx="200" cy="200" r="40" fill="#B4636A" opacity=".09"></circle>
+        <circle cx="200" cy="200" r="20" fill="#B4636A" opacity=".13"></circle>
+        <g transform="translate(362 362)" stroke="#8C7A68" stroke-width="1" fill="none"><circle r="14" fill="#F7F3EC"></circle><path d="M0 -10L4 2L0 0L-4 2Z" fill="#8C7A68"></path><text y="-17" text-anchor="middle" font-size="8" fill="#8C7A68" stroke="none" font-family="Georgia, serif">N</text></g>
+      </svg>
+      <span class="map-pin"><svg viewBox="0 0 24 32" width="34" height="46"><path d="M12 31s10-11.2 10-18.5A10 10 0 0 0 2 12.5C2 19.8 12 31 12 31z" fill="#A1535A"></path><path d="M12 17.5S7.5 14.6 7.5 11.7A2.5 2.5 0 0 1 12 10.4a2.5 2.5 0 0 1 4.5 1.3c0 2.9-4.5 5.8-4.5 5.8z" fill="#FFFFFF"></path></svg></span>
+    </span>
+    <span class="map-foot">
+      <span class="uc" style="font-weight: 500; font-size: clamp(26px, 2.6vw, 34px); line-height: 1.1; letter-spacing: .04em; color: #4A1E22">Trống Đồng Palace</span>
+      <span style="font: 500 clamp(18px, 1.6vw, 21px)/1.4 'Cormorant Garamond', Georgia, serif; color: #4A1E22">{{ t.address }}</span>
+      <span class="map-cta">{{ t.mapCta }} <svg width="22" height="10" viewBox="0 0 24 10" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 5h22M18 1l4 4-4 4"></path></svg></span>
+    </span>
+  </a>
+  </div>
+</section>
+
+<!-- ===== IX. RSVP ===== -->
+<section id="rsvp" style="position: relative; background: #FBF6F1; padding: 130px 20px 140px; overflow: hidden">
+  <div style="max-width: 640px; margin: 0 auto">
+    <div style="display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center; margin-bottom: 50px">
+      <img data-rv="zoom" class="floaty" src="assets/875c7c1edb69b7b70730d28caf15025a.png" alt="" aria-hidden="true" style="width: min(230px, 60vw); height: auto; margin-bottom: 14px">
+      <div data-rv="lines" style="display: flex; flex-direction: column; align-items: center; gap: 12px">
+        <p style="margin: 0; font: 600 13px/1.6 'Cormorant Garamond', Georgia, serif; letter-spacing: .44em; text-transform: uppercase; color: #AE4F66">{{ t.rsvpLabel }}</p>
+        <h2 class="uc" style="margin: 0; font-weight: 300; font-size: clamp(42px, 5.6vw, 72px); line-height: 1; color: #4A1E22">{{ t.rsvpTitle }}</h2>
+        <p style="margin: 0; font: italic 400 20px/1.55 'Cormorant Garamond', Georgia, serif; color: #6A2E33">{{ t.rsvpIntro }}</p>
+      </div>
+    </div>
+
+    <sc-if value="{{ notSent }}" hint-placeholder-val="{{ true }}">
+    <div data-rv="lines" style="display: flex; flex-direction: column; gap: 34px">
+      <div style="display: flex; flex-direction: column; gap: 4px">
+        <label for="rsvpName" style="font: 600 12px/1.6 'Cormorant Garamond', Georgia, serif; letter-spacing: .3em; text-transform: uppercase; color: #AE4F66">{{ t.fName }}</label>
+        <input id="rsvpName" class="uline" type="text" autocomplete="name" value="{{ rName }}" onChange="{{ onRName }}" onInput="{{ onRName }}">
+      </div>
+      <fieldset style="margin: 0; padding: 0; border: 0; display: flex; flex-direction: column; gap: 12px">
+        <legend style="padding: 0; margin-bottom: 12px; font: 600 12px/1.6 'Cormorant Garamond', Georgia, serif; letter-spacing: .3em; text-transform: uppercase; color: #AE4F66">{{ t.fAttend }}</legend>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px">
+          <button type="button" class="opt {{ yesCls }}" aria-pressed="{{ isYes }}" onClick="{{ pickYes }}"><svg class="hrt" viewBox="0 0 24 22" aria-hidden="true"><path d="M12 20S2 13.6 2 7.2A5 5 0 0 1 12 5a5 5 0 0 1 10 2.2C22 13.6 12 20 12 20z"></path></svg><span>{{ t.yes }}</span></button>
+          <button type="button" class="opt {{ noCls }}" aria-pressed="{{ isNo }}" onClick="{{ pickNo }}"><svg class="hrt" viewBox="0 0 24 22" aria-hidden="true"><path d="M12 20S2 13.6 2 7.2A5 5 0 0 1 12 5a5 5 0 0 1 10 2.2C22 13.6 12 20 12 20z"></path></svg><span>{{ t.no }}</span></button>
+        </div>
+      </fieldset>
+      <sc-if value="{{ isYes }}" hint-placeholder-val="{{ false }}">
+        <div style="display: flex; flex-direction: column; gap: 4px">
+          <label for="rsvpCount" style="font: 600 12px/1.6 'Cormorant Garamond', Georgia, serif; letter-spacing: .3em; text-transform: uppercase; color: #AE4F66">{{ t.fCount }}</label>
+          <select id="rsvpCount" class="uline" value="{{ count }}" onChange="{{ onCount }}">
+            <option value="1">{{ t.n1 }}</option>
+            <option value="2">{{ t.n2 }}</option>
+            <option value="3">{{ t.n3 }}</option>
+            <option value="4">{{ t.n4 }}</option>
+            <option value="5">{{ t.n5 }}</option>
+          </select>
+        </div>
+      </sc-if>
+      <div style="display: flex; flex-direction: column; gap: 4px">
+        <label for="rsvpNote" style="font: 600 12px/1.6 'Cormorant Garamond', Georgia, serif; letter-spacing: .3em; text-transform: uppercase; color: #AE4F66">{{ t.fWish }}</label>
+        <textarea id="rsvpNote" class="uline" rows="3" style="resize: vertical" value="{{ note }}" onChange="{{ onNote }}" onInput="{{ onNote }}"></textarea>
+      </div>
+      <sc-if value="{{ hasRErr }}" hint-placeholder-val="{{ false }}">
+        <p role="alert" style="margin: 0; font: 500 17px/1.4 'Cormorant Garamond', Georgia, serif; color: #AE4F66">{{ rErr }}</p>
+      </sc-if>
+      <button type="button" class="btn btn-fill" onClick="{{ sendRsvp }}" style="align-self: center">{{ t.send }}
+        <svg width="24" height="10" viewBox="0 0 24 10" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><path d="M0 5h22M18 1l4 4-4 4"></path></svg>
+      </button>
+    </div>
+    </sc-if>
+
+    <sc-if value="{{ sent }}" hint-placeholder-val="{{ false }}">
+      <div class="lb-img" style="display: flex; flex-direction: column; align-items: center; gap: 16px; text-align: center">
+        <svg class="dr dr-auto" viewBox="0 0 64 60" aria-hidden="true" style="width: 74px; height: 70px" fill="none" stroke="#B4636A" stroke-width="1.2"><path pathLength="1" d="M32 54S6 38 6 20A13 13 0 0 1 32 13a13 13 0 0 1 26 7c0 18-26 34-26 34z"></path></svg>
+        <p class="uc" style="margin: 0; font-weight: 300; font-size: 40px; line-height: 1.1; color: #4A1E22">{{ t.thanks }}, {{ rName }}</p>
+        <p style="margin: 0; max-width: 480px; font: italic 400 21px/1.55 'Cormorant Garamond', Georgia, serif; color: #6A2E33">{{ thanksMsg }}</p>
+      </div>
+    </sc-if>
+  </div>
+</section>
+
+<!-- ===== X. HAPPILY EVER AFTER ===== -->
+<footer style="position: relative; padding: 130px 0 100px; overflow: hidden; background: #FBF7F1">
+  <div class="pat-toile toile-drift" aria-hidden="true" style="position: absolute; inset: -6%"></div>
+  <div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(251,246,241,.96) 0%, rgba(251,246,241,.6) 45%, rgba(251,246,241,.84) 100%)"></div>
+  <div style="position: relative; max-width: 860px; margin: 0 auto; padding: 0 24px; display: flex; flex-direction: column; align-items: center; gap: 20px; text-align: center">
+    <p data-rv="blur" style="margin: 0; font: italic 300 clamp(30px, 4.4vw, 58px)/1.25 'Cormorant Garamond', Georgia, serif; color: #4A1E22">{{ t.ending }}</p>
+    <p data-rv="fade" style="margin: 0; max-width: 560px; font: 400 20px/1.6 'Cormorant Garamond', Georgia, serif; color: #6A2E33">{{ t.endNote }}</p>
+  </div>
+  <div class="keeps" aria-hidden="true">
+    <div class="kp kp-glass" data-rv="zoom"><img class="k-sway" src="assets/a67a5425c1b12dd0384699fbb4956c80.png" alt=""></div>
+    <div class="kp kp-bouquet" data-rv="zoom" style="transition-delay: .15s"><img class="floaty" src="assets/b63bba110b20001b53173e0ce150d20a.png" alt=""></div>
+    <div class="kp kp-dress" data-rv="up" style="transition-delay: .3s"><img class="k-hang" src="assets/a97335bcc43ea612c0318237ac2b1937.png" alt=""></div>
+    <div class="kp kp-candles" data-rv="zoom" style="transition-delay: .45s"><img class="k-glow" src="assets/d8ecbca9aa1d72bb23e5b7943db3d910.png" alt=""></div>
+  </div>
+  <div aria-hidden="true" style="position: relative; height: 1px; max-width: 520px; margin: 56px auto 46px; background: rgba(176,138,85,.45)"></div>
+  <div data-rv="lines" style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 18px; text-align: center; padding: 0 24px">
+    <img src="assets/bfdae63c31b81bab7e05d2fe092a7323.png" alt="" aria-hidden="true" class="floaty" style="width: 86px; height: auto">
+    <p style="margin: 0; max-width: 700px; font: italic 400 clamp(22px, 2.6vw, 32px)/1.45 'Cormorant Garamond', Georgia, serif; color: #4A1E22; text-wrap: pretty">{{ t.theEnd }}</p>
+    <p class="uc" style="margin: 0; font-weight: 400; font-size: 17px; letter-spacing: .22em; color: #6A2E33">Minh Hoàng <span class="amp" style="color: #B4636A">&amp;</span> Tuệ Anh · 03.01.2027</p>
+  </div>
+</footer>
+
+</main>
+</sc-if>
+
+<!-- ======== LIGHTBOX ======== -->
+<sc-if value="{{ lbOpen }}" hint-placeholder-val="{{ false }}">
+  <div role="dialog" aria-modal="true" aria-label="{{ t.albumLabel }}" style="position: fixed; inset: 0; z-index: 95; background: rgba(42,14,18,.95); display: flex; align-items: center; justify-content: center; padding: 24px">
+    <button type="button" class="lb-btn" aria-label="{{ t.close }}" onClick="{{ lbClose }}" style="position: absolute; top: 18px; left: 18px; z-index: 2">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"></path></svg>
+    </button>
+    <button type="button" class="lb-btn" aria-label="{{ t.prev }}" onClick="{{ lbPrev }}" style="position: absolute; left: 16px; top: 50%; margin-top: -26px; z-index: 2">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg>
+    </button>
+    <img src="{{ lbSrc }}" key="{{ lbSrc }}" alt="Ảnh cưới Minh Hoàng và Tuệ Anh" class="lb-img" style="max-width: min(92vw, 900px); max-height: 86vh; object-fit: contain">
+    <button type="button" class="lb-btn" aria-label="{{ t.next }}" onClick="{{ lbNext }}" style="position: absolute; right: 16px; top: 50%; margin-top: -26px; z-index: 2">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M9 5l7 7-7 7"></path></svg>
+    </button>
+    <p class="uc" style="position: absolute; bottom: 18px; left: 0; right: 0; margin: 0; text-align: center; font-weight: 400; font-size: 15px; letter-spacing: .3em; color: #FFFFFF">{{ lbNum }}</p>
+  </div>
+</sc-if>
+
+</div>
+</template>
+<script>!function(){var n,t,e,r,i,o,f,u,c,a,s,h,l,p,y,v,d,_="http://www.w3.org/2000/svg",w="http://www.w3.org/1999/xhtml",m=null,g=void 0,b={},k=[],x=/acit|ex(?:s|g|n|p|$)|rph|grid|ows|mnc|ntw|ine[ch]|zoo|^ord|itera/i,C=Array.isArray;function M(n,t){for(var e in t)n[e]=t[e];return n}function S(n){n&&n.parentNode&&n.parentNode.removeChild(n)}function $(t,e,r){var i,o,f,u={};for(f in e)"key"==f?i=e[f]:"ref"==f?o=e[f]:u[f]=e[f];if(arguments.length>2&&(u.children=arguments.length>3?n.call(arguments,2):r),"function"==typeof t&&t.defaultProps!=m)for(f in t.defaultProps)u[f]===g&&(u[f]=t.defaultProps[f]);return A(t,u,i,o,m)}function A(n,r,i,o,f){var u={type:n,props:r,key:i,ref:o,__k:m,__:m,__b:0,__e:m,__c:m,constructor:g,__v:f==m?++e:f,__i:-1,__u:0};return f==m&&t.vnode!=m&&t.vnode(u),u}function I(n){return n.children}function P(n,t){this.props=n,this.context=t}function E(n,t){if(t==m)return n.__?E(n.__,n.__i+1):m;for(var e;t<n.__k.length;t++)if((e=n.__k[t])!=m&&e.__e!=m)return e.__e;return"function"==typeof n.type?E(n):m}function F(n){if(n.__P&&n.__d){var e=n.__v,r=e.__e,i=[],o=[],f=M({},e);f.__v=e.__v+1,t.vnode&&t.vnode(f),B(n.__P,f,e,n.__n,n.__P.namespaceURI,32&e.__u?[r]:m,i,r==m?E(e):r,!!(32&e.__u),o),f.__v=e.__v,f.__.__k[f.__i]=f,G(i,f,o),e.__e=e.__=null,f.__e!=r&&H(f)}}function H(n){if((n=n.__)!=m&&n.__c!=m)return n.__e=n.__c.base=m,n.__k.some(function(t){if(t!=m&&t.__e!=m)return n.__e=n.__c.base=t.__e}),H(n)}function L(n){(!n.__d&&(n.__d=!0)&&i.push(n)&&!T.__r++||o!=t.debounceRendering)&&((o=t.debounceRendering)||f)(T)}function T(){try{for(var n,t=1;i.length;)i.length>t&&i.sort(u),n=i.shift(),t=i.length,F(n)}finally{i.length=T.__r=0}}function j(n,t,e,r,i,o,f,u,c,a,s){var h,l,p,y,v,d,_=r&&r.__k||k,w=t.length;for(c=O(e,t,_,c,w),h=0;h<w;h++)(p=e.__k[h])!=m&&(l=-1!=p.__i&&_[p.__i]||b,p.__i=h,d=B(n,p,l,i,o,f,u,c,a,s),y=p.__e,p.ref&&l.ref!=p.ref&&(l.ref&&Q(l.ref,m,p),s.push(p.ref,p.__c||y,p)),v==m&&y!=m&&(v=y),4&p.__u?(c=V(p,c,n),l.__e&&(l.__e=m)):"function"==typeof p.type&&d!==g?c=d:y&&(c=y.nextSibling),p.__u&=-7);return e.__e=v,c}function O(n,t,e,r,i){var o,f,u,c,a,s=e.length,h=s,l=0;for(n.__k=new Array(i),o=0;o<i;o++)(f=t[o])!=m&&"boolean"!=typeof f&&"function"!=typeof f?("string"==typeof f||"number"==typeof f||"bigint"==typeof f||f.constructor==String?f=n.__k[o]=A(m,f,m,m,m):C(f)?f=n.__k[o]=A(I,{children:f},m,m,m):f.constructor===g&&f.__b>0?f=n.__k[o]=A(f.type,f.props,f.key,f.ref?f.ref:m,f.__v):n.__k[o]=f,c=o+l,f.__=n,f.__b=n.__b+1,a=f.__i=z(f,e,c,h),u=m,-1!=a&&(h--,(u=e[a])&&(u.__u|=2)),u==m||u.__v==m?(-1==a&&(i>s?l--:i<s&&l++),"function"!=typeof f.type&&(f.__u|=4)):a!=c&&(a==c-1?l--:a==c+1?l++:(a>c?l--:l++,f.__u|=4))):n.__k[o]=m;if(h)for(o=0;o<s;o++)(u=e[o])!=m&&0==(2&u.__u)&&(u.__e==r&&(r=E(u)),U(u,u));return r}function V(n,t,e){var r,i;if("function"==typeof n.type){for(r=n.__k,i=0;r&&i<r.length;i++)r[i]&&(r[i].__=n,t=V(r[i],t,e));return t}n.__e!=t&&(t&&n.type&&!t.parentNode&&(t=E(n)),t=e.insertBefore(n.__e,t||m));do{t=t&&t.nextSibling}while(t!=m&&8==t.nodeType);return t}function z(n,t,e,r){var i,o,f,u=n.key,c=n.type,a=t[e],s=a!=m&&0==(2&a.__u);if(a===m&&null==u||s&&u==a.key&&c==a.type)return e;if(r>(s?1:0))for(i=e-1,o=e+1;i>=0||o<t.length;)if((a=t[f=i>=0?i--:o++])!=m&&0==(2&a.__u)&&u==a.key&&c==a.type)return f;return-1}function N(n,t,e){"-"==t[0]?n.setProperty(t,e==m?"":e):n[t]=e==m?"":"number"!=typeof e||x.test(t)?e:e+"px"}function R(n,t,e,r,i){var o,f;n:if("style"==t)if("string"==typeof e)n.style.cssText=e;else{if("string"==typeof r&&(n.style.cssText=r=""),r)for(t in r)e&&t in e||N(n.style,t,"");if(e)for(t in e)r&&e[t]==r[t]||N(n.style,t,e[t])}else if("o"==t[0]&&"n"==t[1])o=t!=(t=t.replace(h,"$1")),f=t.toLowerCase(),t=f in n||"onFocusOut"==t||"onFocusIn"==t?f.slice(2):t.slice(2),n.l||(n.l={}),n.l[t+o]=e,e?r?e[s]=r[s]:(e[s]=l,n.addEventListener(t,o?y:p,o)):n.removeEventListener(t,o?y:p,o);else{if(i==_)t=t.replace(/xlink(H|:h)/,"h").replace(/sName$/,"s");else if("width"!=t&&"height"!=t&&"href"!=t&&"list"!=t&&"form"!=t&&"tabIndex"!=t&&"download"!=t&&"rowSpan"!=t&&"colSpan"!=t&&"role"!=t&&"popover"!=t&&t in n)try{n[t]=e==m?"":e;break n}catch(n){}"function"==typeof e||(e==m||!1===e&&"-"!=t[4]?n.removeAttribute(t):n.setAttribute(t,"popover"==t&&1==e?"":e))}}function q(n){return function(e){if(this.l){var r=this.l[e.type+n];if(e[a]==m)e[a]=l++;else if(e[a]<r[s])return;return r(t.event?t.event(e):e)}}}function B(n,e,r,i,o,f,u,c,a,s){var h,l,p,y,v,d,_,w,b,x,$,A,F,H,L,T,O=e.type;if(e.constructor!==g)return m;128&r.__u&&(a=!!(32&r.__u),f=[c=e.__e=r.__e]),(h=t.__b)&&h(e);n:if("function"==typeof O){l=u.length;try{if(b=e.props,x=O.prototype&&O.prototype.render,$=(h=O.contextType)&&i[h.__c],A=h?$?$.props.value:h.__:i,r.__c?w=(p=e.__c=r.__c).__=p.__E:(x?e.__c=p=new O(b,A):(e.__c=p=new P(b,A),p.constructor=O,p.render=W),$&&$.sub(p),p.state||(p.state={}),p.__n=i,y=p.__d=!0,p.__h=[],p._sb=[]),x&&p.__s==m&&(p.__s=p.state),x&&O.getDerivedStateFromProps!=m&&(p.__s==p.state&&(p.__s=M({},p.__s)),M(p.__s,O.getDerivedStateFromProps(b,p.__s))),v=p.props,d=p.state,p.__v=e,y)x&&O.getDerivedStateFromProps==m&&p.componentWillMount!=m&&p.componentWillMount(),x&&p.componentDidMount!=m&&p.__h.push(p.componentDidMount);else{if(x&&O.getDerivedStateFromProps==m&&b!==v&&p.componentWillReceiveProps!=m&&p.componentWillReceiveProps(b,A),e.__v==r.__v||!p.__e&&p.shouldComponentUpdate!=m&&!1===p.shouldComponentUpdate(b,p.__s,A)){e.__v!=r.__v&&(p.props=b,p.state=p.__s,p.__d=!1),e.__e=r.__e,e.__k=r.__k,e.__k.some(function(n){n&&(n.__=e)}),k.push.apply(p.__h,p._sb),p._sb=[],p.__h.length&&u.push(p),c=E(r);break n}p.componentWillUpdate!=m&&p.componentWillUpdate(b,p.__s,A),x&&p.componentDidUpdate!=m&&p.__h.push(function(){p.componentDidUpdate(v,d,_)})}if(p.context=A,p.props=b,p.__P=n,p.__e=!1,F=t.__r,H=0,x)p.state=p.__s,p.__d=!1,F&&F(e),h=p.render(p.props,p.state,p.context),k.push.apply(p.__h,p._sb),p._sb=[];else do{p.__d=!1,F&&F(e),h=p.render(p.props,p.state,p.context),p.state=p.__s}while(p.__d&&++H<25);p.state=p.__s,p.getChildContext!=m&&(i=M(M({},i),p.getChildContext())),x&&!y&&p.getSnapshotBeforeUpdate!=m&&(_=p.getSnapshotBeforeUpdate(v,d)),L=h!=m&&h.type===I&&h.key==m?J(h.props.children):h,c=j(n,C(L)?L:[L],e,r,i,o,f,u,c,a,s),p.base=e.__e,e.__u&=-161,p.__h.length&&u.push(p),w&&(p.__E=p.__=m)}catch(n){if(u.length=l,e.__v=m,a||f!=m){if(n.then){for(e.__u|=a?160:128;c&&8==c.nodeType&&c.nextSibling;)c=c.nextSibling;f!=m&&(f[f.indexOf(c)]=m),e.__e=c}else if(f!=m)for(T=f.length;T--;)S(f[T])}else e.__e=r.__e;e.__k==m&&(e.__k=r.__k||[]),n.then||D(e),t.__e(n,e,r)}}else f==m&&e.__v==r.__v?(e.__k=r.__k,e.__e=r.__e):c=e.__e=K(r.__e,e,r,i,o,f,u,a,s);return(h=t.diffed)&&h(e),128&e.__u?void 0:c}function D(n){n&&(n.__c&&(n.__c.__e=!0),n.__k&&n.__k.some(D))}function G(n,e,r){for(var i=0;i<r.length;i++)Q(r[i],r[++i],r[++i]);t.__c&&t.__c(e,n),n.some(function(e){try{n=e.__h,e.__h=[],n.some(function(n){n.call(e)})}catch(n){t.__e(n,e.__v)}})}function J(n){return"object"!=typeof n||n==m||n.__b>0?n:C(n)?n.map(J):n.constructor!==g?null:M({},n)}function K(e,r,i,o,f,u,c,a,s){var h,l,p,y,v,d,k,x=i.props||b,M=r.props,$=r.type;if("svg"==$?f=_:"math"==$?f="http://www.w3.org/1998/Math/MathML":f||(f=w),u!=m)for(h=0;h<u.length;h++)if((v=u[h])&&"setAttribute"in v==!!$&&($?v.localName==$:3==v.nodeType)){e=v,u[h]=m;break}if(e==m){if($==m)return document.createTextNode(M);e=document.createElementNS(f,$,M.is&&M),a&&(t.__m&&t.__m(r,u),a=!1),u=m}if($==m)x===M||a&&e.data==M||(e.data=M);else{if(u="textarea"==$&&M.defaultValue!=m?m:u&&n.call(e.childNodes),!a&&u!=m)for(x={},h=0;h<e.attributes.length;h++)x[(v=e.attributes[h]).name]=v.value;for(h in x)v=x[h],"dangerouslySetInnerHTML"==h?p=v:"children"==h||h in M||"value"==h&&"defaultValue"in M||"checked"==h&&"defaultChecked"in M||R(e,h,m,v,f);for(h in M)v=M[h],"children"==h?y=v:"dangerouslySetInnerHTML"==h?l=v:"value"==h?d=v:"checked"==h?k=v:a&&"function"!=typeof v||x[h]===v||R(e,h,v,x[h],f);if(l)a||p&&(l.__html==p.__html||l.__html==e.innerHTML)||(e.innerHTML=l.__html),r.__k=[];else if(p&&(e.innerHTML=""),j("template"==r.type?e.content:e,C(y)?y:[y],r,i,o,"foreignObject"==$?w:f,u,c,u?u[0]:i.__k&&E(i,0),a,s),u!=m)for(h=u.length;h--;)S(u[h]);a&&"textarea"!=$||(h="value","progress"==$&&d==m?e.removeAttribute("value"):d!=g&&(d!==e[h]||"progress"==$&&!d||"option"==$&&d!=x[h])&&R(e,h,d,x[h],f),h="checked",k!=g&&k!=e[h]&&R(e,h,k,x[h],f))}return e}function Q(n,e,r){try{if("function"==typeof n){var i="function"==typeof n.__u;i&&n.__u(),i&&e==m||(n.__u=n(e))}else n.current=e}catch(n){t.__e(n,r)}}function U(n,e,r){var i,o;if(t.unmount&&t.unmount(n),(i=n.ref)&&(i.current&&i.current!=n.__e||Q(i,m,e)),(i=n.__c)!=m){if(i.componentWillUnmount)try{i.componentWillUnmount()}catch(n){t.__e(n,e)}i.base=i.__P=i.__n=m}if(i=n.__k)for(o=0;o<i.length;o++)i[o]&&U(i[o],e,r||"function"!=typeof n.type);r||S(n.__e),n.__c=n.__=n.__e=g}function W(n,t,e){return this.constructor(n,e)}function X(e,r,i){var o,f,u,c;r==document&&(r=document.documentElement),t.__&&t.__(e,r),f=(o="function"==typeof i)?m:i&&i.__k||r.__k,u=[],c=[],B(r,e=(!o&&i||r).__k=$(I,m,[e]),f||b,b,r.namespaceURI,!o&&i?[i]:f?m:r.firstChild?n.call(r.childNodes):m,u,!o&&i?i:f?f.__e:r.firstChild,o,c),G(u,e,c),e.props.children=m}n=k.slice,t={__e:function(n,t,e,r){for(var i,o,f;t=t.__;)if((i=t.__c)&&!i.__)try{if((o=i.constructor)&&o.getDerivedStateFromError!=m&&(i.setState(o.getDerivedStateFromError(n)),f=i.__d),i.componentDidCatch!=m&&(i.componentDidCatch(n,r||{}),f=i.__d),f)return i.__E=i}catch(t){n=t}throw n}},e=0,r=function(n){return n!=m&&n.constructor===g},P.prototype.setState=function(n,t){var e;e=this.__s!=m&&this.__s!=this.state?this.__s:this.__s=M({},this.state),"function"==typeof n&&(n=n(M({},e),this.props)),n&&M(e,n),n!=m&&this.__v&&(t&&this._sb.push(t),L(this))},P.prototype.forceUpdate=function(n){this.__v&&(this.__e=!0,n&&this.__h.push(n),L(this))},P.prototype.render=I,i=[],f="function"==typeof Promise?Promise.prototype.then.bind(Promise.resolve()):setTimeout,u=function(n,t){return n.__v.__b-t.__v.__b},T.__r=0,c=Math.random().toString(8),a="__d"+c,s="__a"+c,h=/(PointerCapture)$|Capture$/i,l=0,p=q(!1),y=q(!0),v=0,d={__proto__:null,render:X,hydrate:function n(t,e){X(t,e,n)},createElement:$,h:$,Fragment:I,createRef:function(){return{current:m}},isValidElement:r,Component:P,cloneElement:function(t,e,r){var i,o,f,u,c=M({},t.props);for(f in t.type&&t.type.defaultProps&&(u=t.type.defaultProps),e)"key"==f?i=e[f]:"ref"==f?o=e[f]:c[f]=e[f]===g&&u!=g?u[f]:e[f];return arguments.length>2&&(c.children=arguments.length>3?n.call(arguments,2):r),A(t.type,c,i||t.key,o||t.ref,m)},createContext:function(n){function t(n){var e,r;return this.getChildContext||(e=new Set,(r={})[t.__c]=this,this.getChildContext=function(){return r},this.componentWillUnmount=function(){e=m},this.shouldComponentUpdate=function(n){this.props.value!=n.value&&e.forEach(function(n){n.__e=!0,L(n)})},this.sub=function(n){e.add(n);var t=n.componentWillUnmount;n.componentWillUnmount=function(){e&&e.delete(n),t&&t.call(n)}}),n.children}return t.__c="__cC"+v++,t.__=n,t.Provider=t.__l=(t.Consumer=function(n,t){return n.children(t)}).contextType=t,t},toChildArray:function n(t,e){return e=e||[],t==m||"boolean"==typeof t||(C(t)?t.some(function(t){n(t,e)}):e.push(t)),e},options:t},typeof module<"u"?module.exports=d:self.preact=d}();
+//# sourceMappingURL=preact.min.js.map
+</script>
+<script>
+(function () {
+  var P = window.preact, h = P.h;
+  var ONE = /^\s*\{\{\s*([\w$.]+)\s*\}\}\s*$/, ANY = /\{\{\s*([\w$.]+)\s*\}\}/g;
+  function get(o, path) { var ps = path.split('.'); for (var i = 0; i < ps.length; i++) { if (o == null) return undefined; o = o[ps[i]]; } return o; }
+  function interp(str, vals) { return str.replace(ANY, function (_, p) { var v = get(vals, p); return v == null ? '' : String(v); }); }
+  function kids(node, vals) { var out = []; node.childNodes.forEach(function (c) { var r = conv(c, vals); if (r == null) return; if (Array.isArray(r)) out.push.apply(out, r); else out.push(r); }); return out; }
+  function conv(node, vals) {
+    if (node.nodeType === 3) { var t = node.nodeValue; return t.indexOf('{{') < 0 ? t : interp(t, vals); }
+    if (node.nodeType !== 1) return null;
+    var tag = node.localName;
+    if (tag === 'sc-if') {
+      var a = node.getAttribute('value') || '', mm = ONE.exec(a);
+      return (mm ? get(vals, mm[1]) : a) ? kids(node, vals) : null;
+    }
+    var props = {};
+    for (var i = 0; i < node.attributes.length; i++) {
+      var at = node.attributes[i], name = at.name, raw = at.value;
+      if (name === 'hint-placeholder-val') continue;
+      var m1 = ONE.exec(raw), v = m1 ? get(vals, m1[1]) : (raw.indexOf('{{') >= 0 ? interp(raw, vals) : raw);
+      if (/^on[a-z]+$/i.test(name)) { if (typeof v === 'function') props['on' + name.slice(2).toLowerCase()] = v; continue; }
+      if (v === false || v == null) { if (/^aria-/.test(name) && v === false) props[name] = 'false'; continue; }
+      if (v === true) v = /^aria-/.test(name) ? 'true' : '';
+      props[name] = v;
+    }
+    return h(tag, props, kids(node, vals));
+  }
+  var queued = false, comp, root, tplRoot;
+  function render() {
+    queued = false;
+    var vals = comp.renderVals() || {};
+    P.render(h(P.Fragment, null, kids(tplRoot, vals)), root);
+  }
+  window.DCLogic = function DCLogic(props) { this.props = props; this.state = {}; };
+  window.DCLogic.prototype.setState = function (p) {
+    if (typeof p === 'function') p = p(this.state, this.props);
+    this.state = Object.assign({}, this.state, p);
+    if (!queued && mounted) { queued = true; Promise.resolve().then(function () { render(); if (comp.componentDidUpdate) comp.componentDidUpdate(); }); }
+  };
+  var mounted = false;
+  window.__mountDC = function (Component, props) {
+    tplRoot = document.getElementById('dc-tpl').content;
+    root = document.getElementById('dc-root');
+    comp = new Component(props);
+    render(); mounted = true;
+    if (comp.componentDidMount) comp.componentDidMount();
+  };
+})();
+</script>
+<script>
+window.__sendRsvp = function (d) {
+  var url = "https://script.google.com/macros/s/AKfycbwKFeop9cUFnSWHBovQtZmlfr669lYLQqnhoMfIhFEzvJkfvFeVmUO_6w2odNjlrZkV/exec";
+  try {
+    fetch(url, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(d) })
+      .catch(function () {});
+  } catch (e) {}
+};
+</script>
+<script>
+
+var COPY = {
+  vi: {
+    coverKicker: 'Một câu chuyện cổ tích',
+    coverLabel: 'Kính mời quý khách nhập tên để mở thiệp',
+    coverPh: 'Tên của quý khách',
+    coverBtn: 'Mở thiệp',
+    coverErr: 'Vui lòng nhập tên của quý khách',
+    capTitle: 'Ghép trái tim để mở thiệp', capSub: 'Kéo thanh trượt để đưa mảnh tim vào đúng chỗ', capHint: 'Kéo sang phải', capOk: 'Tuyệt vời! Đang mở thiệp…', capFail: 'Chưa khớp rồi, thử lại nhé!', capAria: 'Thanh trượt ghép hình, dùng phím mũi tên để di chuyển, Enter để thả', capNew: 'Đổi hình khác',
+    deceased: 'Đã khuất', swipeHint: 'Vuốt ngang để đọc tiếp', prevCh: 'Chương trước', nextCh: 'Chương sau',
+    heroOnce: 'Ngày xửa ngày xưa, có một chuyện tình…',
+    heroKicker: 'Lễ thành hôn',
+    heroDay: 'Chủ nhật · Tức ngày 26 tháng 11 năm Bính Ngọ',
+    hanoi: 'Hà Nội',
+    turnPage: 'Lật trang',
+    prologueLabel: 'Lời tựa',
+    p0: 'G', p1: 'ặp nhau là chữ ', w1: 'Duyên',
+    p2: ', nhưng đi qua những tháng ngày xa cách hai miền Nam – Bắc để cùng hướng về một mái nhà lại nhờ chữ ',
+    w2: 'Thương',
+    p3: ' và lòng kiên định. Khoảng cách hàng ngàn cây số đã trở thành phép thử quý giá, giúp hai tâm hồn càng thêm thấu hiểu, bao dung và trân trọng từng khoảnh khắc bên nhau. Hôm nay, mọi khoảng cách đều khép lại để mở ra một khởi đầu cho hành trình xây dựng tổ ấm mới.',
+    invLabel: 'Thư mời',
+    announce: 'Trân trọng báo tin lễ thành hôn của con chúng tôi',
+    groomFam: 'Nhà trai', brideFam: 'Nhà gái', mr: 'Ông', mrs: 'Bà',
+    groomRole: 'Chú rể', brideRole: 'Cô dâu',
+    cardPre: 'Trân trọng kính mời gia đình', cardPost: '', hasPost: false,
+    cardTo: 'tới dự bữa tiệc chung vui cùng gia đình chúng tôi, mừng lễ thành hôn của',
+    cardTime: '17:30 · Chủ nhật',
+    lunar: 'Tức ngày 26 tháng 11 năm Bính Ngọ',
+    address: 'Số 2 Lãng Yên, Hai Bà Trưng, Hà Nội',
+    storyLabel: 'Chuyện của chúng mình',
+    chapter: 'Chương',
+    ch1t: 'Đêm giao thừa',
+    ch1: 'Từ hai người bạn chỉ biết nhau qua màn hình Facebook, buổi hẹn đầu tiên của chúng mình bắt đầu vào đêm 29 Tết với lời rủ đi xem pháo hoa. Chẳng ngờ cuộc trò chuyện đêm ấy lại kéo dài suốt 4 tiếng đồng hồ không dứt, và cũng chính từ khoảnh khắc đó, tình yêu của hai đứa tự nhiên bắt đầu.',
+    ch2t: 'Những ngày tháng yêu xa',
+    ch2: 'Đã có lúc tình yêu của chúng mình phải thử lửa bằng khoảng cách hai đầu Bắc - Nam, khi một người vào Sài Gòn lập nghiệp bộn bề với cuộc sống mới, người ở lại đối mặt với không ít áp lực thi cử và công việc. Chính những tháng ngày kiên nhẫn đồng hành từ xa và quyết định trở về bên nhau ấy đã giúp hai đứa thêm thấu hiểu, nhận ra chẳng nơi đâu bình yên bằng việc được ở cạnh người thương.',
+    ch3t: 'Về chung một nhà',
+    ch3: 'Đi qua tất cả, chúng mình hạnh phúc khi nhận ra đối phương chính là bến đỗ bình yên nhất của cuộc đời. Dù ngoài kia có bao nhiêu áp lực hay thử thách, hai đứa vẫn luôn có một điểm tựa vững chắc phía sau để cùng sẻ chia mọi buồn vui, luôn nghĩ cho nhau và nắm tay nhau vun đắp tổ ấm trọn đời.',
+    alt1: 'Hình vẽ chú rể bế cô dâu', alt2: 'Hình vẽ đài phun nước', alt3: 'Hình vẽ bàn tiệc cưới',
+    interlude: 'Và rồi, mọi khoảng cách đều khép lại…',
+    tlLabel: 'Lịch trình hôn lễ', tlTitle: 'Ngày chung đôi', tlSub: 'Chủ nhật, 03 tháng 01 năm 2027',
+    tl1: 'Đón khách & chụp ảnh kỷ niệm', tl2: 'Lễ thành hôn', tl3: 'Khai tiệc',
+    albumLabel: 'Album kỷ niệm', albumTitle: 'Khoảnh khắc', view: 'Xem ảnh',
+    mapCta: 'Mở bản đồ', mapAria: 'Mở bản đồ Trống Đồng Palace trên Google Maps',
+    venueLabel: 'Địa điểm tổ chức', venueWhen: '17:30 · Chủ nhật\n03.01.2027', directions: 'Chỉ đường',
+    rsvpLabel: 'Hồi âm', rsvpTitle: 'Xác nhận tham dự',
+    rsvpIntro: 'Sự hiện diện của quý khách là niềm vinh hạnh của gia đình chúng tôi.',
+    fName: 'Họ và tên', fAttend: 'Quý khách sẽ tham dự chứ?', yes: 'Chắc chắn sẽ tới', no: 'Rất tiếc không thể tới',
+    fCount: 'Số người tham dự', n1: '1 người', n2: '2 người', n3: '3 người', n4: '4 người', n5: '5 người trở lên',
+    fWish: 'Lời chúc gửi cô dâu chú rể', send: 'Gửi hồi âm',
+    errName: 'Vui lòng nhập họ tên', errAttend: 'Vui lòng chọn tham dự hoặc không',
+    thanks: 'Cảm ơn',
+    thanksYes: 'Hẹn gặp quý khách lúc 17:30, Chủ nhật 03.01.2027 tại Trống Đồng Palace.',
+    thanksNo: 'Cảm ơn quý khách đã gửi lời chúc phúc đến chúng mình.',
+    ending: '…và họ sống hạnh phúc mãi mãi về sau.',
+    endNote: 'Sự hiện diện của quý khách là niềm vinh hạnh cho gia đình chúng tôi.',
+    theEnd: 'Cảm ơn quý khách đã đọc câu chuyện của chúng mình đến tận trang cuối cùng. Hy vọng sẽ được gặp quý khách trong ngày vui của chúng mình!',
+    close: 'Đóng', prev: 'Ảnh trước', next: 'Ảnh tiếp'
+  },
+  en: {
+    coverKicker: 'A fairy tale',
+    coverLabel: 'Please enter your name to open the invitation',
+    coverPh: 'Your name',
+    coverBtn: 'Open',
+    coverErr: 'Please enter your name',
+    capTitle: 'Complete the heart to open', capSub: 'Slide to fit the heart piece into place', capHint: 'Slide to the right', capOk: 'Perfect! Opening your invitation…', capFail: 'Not quite — try again!', capAria: 'Puzzle slider, use arrow keys to move and Enter to release', capNew: 'New puzzle',
+    deceased: 'In loving memory', swipeHint: 'Swipe to keep reading', prevCh: 'Previous chapter', nextCh: 'Next chapter',
+    heroOnce: 'Once upon a time, there was a love story…',
+    heroKicker: 'The Wedding',
+    heroDay: 'Sunday · the 26th day of the 11th lunar month',
+    hanoi: 'Hanoi',
+    turnPage: 'Turn the page',
+    prologueLabel: 'Prologue',
+    p0: 'M', p1: 'eeting each other was ', w1: 'fate',
+    p2: '; but crossing the long months apart between South and North to come home under one roof took ',
+    w2: 'love',
+    p3: ' and steadfast hearts. Thousands of kilometres became a precious test, helping two souls understand, forgive and cherish every moment together. Today, every distance closes, opening the beginning of our journey to build a new home.',
+    invLabel: 'The Invitation',
+    announce: 'Together with their families, joyfully announce the marriage of their children',
+    groomFam: 'The Groom’s Family', brideFam: 'The Bride’s Family', mr: 'Mr.', mrs: 'Mrs.',
+    groomRole: 'The Groom', brideRole: 'The Bride',
+    cardPre: 'We cordially invite', cardPost: '& family', hasPost: true,
+    cardTo: 'to celebrate the wedding of',
+    cardTime: '5:30 pm · Sunday',
+    lunar: '26th day of the 11th lunar month, Year of the Horse',
+    address: '2 Lang Yen, Hai Ba Trung, Hanoi',
+    storyLabel: 'Story of Us',
+    chapter: 'Chapter',
+    ch1t: 'New Year’s Eve',
+    ch1: 'From two friends who only knew each other through a Facebook screen, our very first date began on Lunar New Year’s Eve with an invitation to watch the fireworks. Little did we know that our conversation that night would last for four hours straight, and from that exact moment, our love story naturally began.',
+    ch2t: 'Miles Apart, Close at Heart',
+    ch2: 'Our love was once tested by the distance between North and South, one adjusting to a busy new life in Saigon, the other navigating exam pressures and work back home. Walking together from afar and eventually choosing to reunite only deepened our bond, reminding us that true peace is simply being by each other’s side.',
+    ch3t: 'Choosing Forever Together',
+    ch3: 'After everything we’ve been through, our greatest happiness is knowing we have found our peaceful haven in each other. No matter what pressures or challenges lie ahead, we know we will always have a steadfast support system, sharing every joy and sorrow, caring for one another, and walking hand in hand for the rest of our lives.',
+    alt1: 'Illustration of the groom carrying the bride', alt2: 'Illustration of a fountain', alt3: 'Illustration of a wedding banquet table',
+    interlude: 'And then, every distance came to a close…',
+    tlLabel: 'Wedding Timeline', tlTitle: 'The Big Day', tlSub: 'Sunday, January 3rd, 2027',
+    tl1: 'Welcome & Photo Moments', tl2: 'Wedding Ceremony', tl3: 'Dinner Reception',
+    albumLabel: 'Our Memories', albumTitle: 'Moments', view: 'View photo',
+    mapCta: 'Open the map', mapAria: 'Open Trống Đồng Palace in Google Maps',
+    venueLabel: 'The Venue', venueWhen: '5:30 pm · Sunday\nJanuary 3rd, 2027', directions: 'Get directions',
+    rsvpLabel: 'R.S.V.P', rsvpTitle: 'Will you join us?',
+    rsvpIntro: 'Your presence would be the greatest honour to our families.',
+    fName: 'Full name', fAttend: 'Will you attend?', yes: 'Joyfully accept', no: 'Regretfully decline',
+    fCount: 'Number of guests', n1: '1 guest', n2: '2 guests', n3: '3 guests', n4: '4 guests', n5: '5 or more',
+    fWish: 'Wishes for the couple', send: 'Send reply',
+    errName: 'Please enter your name', errAttend: 'Please choose an option',
+    thanks: 'Thank you',
+    thanksYes: 'We look forward to celebrating with you at 5:30 pm, Sunday, January 3rd, 2027 at Trống Đồng Palace.',
+    thanksNo: 'Thank you for your kind wishes — you will be with us in spirit.',
+    ending: '…and they lived happily ever after.',
+    endNote: 'Your presence is the greatest gift to our families.',
+    theEnd: 'Thank you for reading our story all the way to the very last page. We truly hope to see you on our special day!',
+    close: 'Close', prev: 'Previous photo', next: 'Next photo'
+  }
+};
+var PHOTOS = [
+  'assets/92e9fba1636aad6b4769fbb416db390e.jpg',
+  'assets/92895a130c9ead0b05765a508900ac28.jpg',
+  'assets/159eedae9478f253553ad5b968a96968.jpg',
+  'assets/121e2558345605c4481983d4385c2e8a.jpg',
+  'assets/72928e558d4890ec2e1d2208299a5026.jpg',
+  'assets/5f86a10cf5cb1c06643fe1cf05c3510e.jpg',
+  'assets/42c8e41c228c86edee8aff3357eba363.jpg',
+  'assets/04e6e1e47456d52187a40348cfd73842.jpg',
+  'assets/b60dc07953767dafd9ac361700f06536.jpg',
+  'assets/fb9e3a353063d84fa7350cc40c195e89.jpg',
+  'assets/a05b44bb5f62a0fdb2e4ab389f961890.jpg',
+  'assets/1743170863f62b4dd98db1ae15b96462.jpg',
+  'assets/5783211af5253fbd3be0e5a0f7bb732c.jpg',
+  'assets/766423a407aaae19bf92bf397e2be159.jpg'
+];
+class Component extends DCLogic {
+  componentDidMount() {
+    var self = this;
+    this._on = function () {
+      if (self._raf) return;
+      var raf = window.requestAnimationFrame || function (f) { return setTimeout(f, 16); };
+      self._raf = raf(function () { self._raf = null; self.tickNow(); });
+    };
+    try {
+      window.addEventListener('scroll', this._on, { passive: true });
+      window.addEventListener('resize', this._on);
+    } catch (x) {}
+    this.wire();
+  }
+  componentDidUpdate() { this.wire(); }
+  componentWillUnmount() {
+    try {
+      window.removeEventListener('scroll', this._on);
+      window.removeEventListener('resize', this._on);
+      if (this._io) this._io.disconnect();
+    } catch (x) {}
+  }
+  capRelease(v) {
+    var self = this;
+    var st = this.state || {};
+    var cap = document.querySelector('[data-cap]');
+    if (st.capOk) return;
+    if (cap) cap.classList.remove('dragging');
+    if (Math.abs(v - (st.tx || 0)) < 0.045) {
+      if (cap) cap.style.setProperty('--sx', String(st.tx));
+      var name = String(this.guestDraft != null ? this.guestDraft : (st.guest || '')).trim();
+      this.setState({ sx: st.tx, capOk: true, capFail: false, playing: true });
+      this.playMusic(st.lang || 'vi');
+      setTimeout(function () {
+        self.setState({ capOpen: false, opened: true, rName: name });
+        try { window.scrollTo(0, 0); } catch (x) {}
+      }, 850);
+    } else {
+      if (cap) { cap.style.setProperty('--sx', '0'); cap.classList.remove('moved'); }
+      this.setState({ sx: 0, capFail: true });
+      clearTimeout(this._ft);
+      this._ft = setTimeout(function () { self.setState({ capFail: false }); }, 1400);
+    }
+  }
+  wireCap() {
+    var self = this;
+    var cap = document.querySelector('[data-cap]');
+    if (!cap) return;
+    var st = this.state || {};
+    cap.style.setProperty('--tx', String(typeof st.tx === 'number' ? st.tx : 0.6));
+    cap.style.setProperty('--ty', String(typeof st.ty === 'number' ? st.ty : 8));
+    if (!cap.classList.contains('dragging')) {
+      var sv = typeof st.sx === 'number' ? st.sx : 0;
+      cap.style.setProperty('--sx', String(sv));
+      cap.classList.toggle('moved', sv > 0.03);
+    }
+    var handle = cap.querySelector('.cap-handle');
+    var track = cap.querySelector('.cap-track');
+    if (!handle || !track || handle._wired) return;
+    handle._wired = true;
+    var start = function (clientX, pid) {
+      var s = self.state || {};
+      if (s.capOk) return null;
+      var span = Math.max(1, track.getBoundingClientRect().width - 76);
+      var s0 = typeof s.sx === 'number' ? s.sx : 0;
+      cap.classList.add('dragging');
+      if (s.capFail) self.setState({ capFail: false });
+      var cur = s0;
+      return {
+        move: function (x) {
+          var v = s0 + (x - clientX) / span;
+          cur = v < 0 ? 0 : v > 1 ? 1 : v;
+          cap.style.setProperty('--sx', String(cur));
+          cap.classList.toggle('moved', cur > 0.03);
+        },
+        end: function () { self.capRelease(cur); }
+      };
+    };
+    if (window.PointerEvent) {
+      handle.addEventListener('pointerdown', function (e) {
+        var d = start(e.clientX);
+        if (!d) return;
+        e.preventDefault();
+        try { handle.setPointerCapture(e.pointerId); } catch (x) {}
+        var mv = function (ev) { d.move(ev.clientX); };
+        var up = function () {
+          handle.removeEventListener('pointermove', mv);
+          handle.removeEventListener('pointerup', up);
+          handle.removeEventListener('pointercancel', up);
+          window.removeEventListener('pointerup', up);
+          d.end();
+        };
+        handle.addEventListener('pointermove', mv);
+        handle.addEventListener('pointerup', up);
+        handle.addEventListener('pointercancel', up);
+        window.addEventListener('pointerup', up);
+      });
+    } else {
+      handle.addEventListener('touchstart', function (e) {
+        var t0 = e.touches[0]; var d = start(t0.clientX);
+        if (!d) return;
+        var mv = function (ev) { ev.preventDefault(); d.move(ev.touches[0].clientX); };
+        var up = function () { document.removeEventListener('touchmove', mv); document.removeEventListener('touchend', up); d.end(); };
+        document.addEventListener('touchmove', mv, { passive: false });
+        document.addEventListener('touchend', up);
+      }, { passive: true });
+      handle.addEventListener('mousedown', function (e) {
+        var d = start(e.clientX);
+        if (!d) return;
+        e.preventDefault();
+        var mv = function (ev) { d.move(ev.clientX); };
+        var up = function () { document.removeEventListener('mousemove', mv); document.removeEventListener('mouseup', up); d.end(); };
+        document.addEventListener('mousemove', mv);
+        document.addEventListener('mouseup', up);
+      });
+    }
+  }
+  wire() {
+    try { this.wireCap(); } catch (x) {}
+    try { this.wireHs(); } catch (x) {}
+    var root = document.querySelector('[data-book]');
+    if (!root) return;
+    try {
+      var self = this;
+      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var els = root.querySelectorAll('[data-rv]:not([data-obs])');
+      if (!('IntersectionObserver' in window) || reduce) {
+        els.forEach(function (e) { e.setAttribute('data-obs', '1'); e.classList.add('in'); });
+      } else {
+        if (!this._io) {
+          this._io = new IntersectionObserver(function (ents) {
+            ents.forEach(function (en) {
+              if (en.isIntersecting) { en.target.classList.add('in'); self._io.unobserve(en.target); }
+            });
+          }, { threshold: 0, rootMargin: '0px 0px -10% 0px' });
+        }
+        root.classList.add('rvon');
+        els.forEach(function (e) { e.setAttribute('data-obs', '1'); self._io.observe(e); });
+      }
+      this.tickNow();
+    } catch (x) {
+      root.classList.remove('rvon');
+    }
+  }
+  tickNow() {
+    var root = document.querySelector('[data-book]');
+    if (!root) return;
+    try {
+      var vh = window.innerHeight || 800;
+      var de = document.documentElement;
+      var max = Math.max(1, (de.scrollHeight || 0) - vh);
+      var y = window.scrollY || de.scrollTop || 0;
+      var cl = function (v) { return v < 0 ? 0 : v > 1 ? 1 : v; };
+      root.style.setProperty('--gp', cl(y / max).toFixed(4));
+      var self = this;
+      root.querySelectorAll('[data-pin]').forEach(function (el) {
+        var r = el.getBoundingClientRect();
+        var q = cl(-r.top / Math.max(1, r.height - vh));
+        el.style.setProperty('--q', q.toFixed(4));
+        if (el.hasAttribute('data-story')) {
+          var i = Math.min(2, Math.floor(q * 3 + 0.0001));
+          var cur = (self.state && typeof self.state.chap === 'number') ? self.state.chap : 0;
+          if (i !== cur) self.setState({ chap: i });
+        }
+      });
+      root.querySelectorAll('[data-prog]').forEach(function (el) {
+        var r = el.getBoundingClientRect();
+        el.style.setProperty('--p', cl((vh - r.top) / (vh + r.height)).toFixed(4));
+      });
+      root.querySelectorAll('[data-fill]').forEach(function (el) {
+        var r = el.getBoundingClientRect();
+        el.style.setProperty('--f', cl((vh * 0.6 - r.top) / Math.max(1, r.height)).toFixed(4));
+      });
+    } catch (x) {}
+  }
+  fadeIn(a, target) {
+    try {
+      clearInterval(a._f);
+      a.volume = 0;
+      a._f = setInterval(function () {
+        var v = Math.min(target, (a.volume || 0) + 0.05);
+        a.volume = v;
+        if (v >= target) clearInterval(a._f);
+      }, 110);
+    } catch (x) {}
+  }
+  fadeOut(a) {
+    try {
+      clearInterval(a._f);
+      var before = a.volume;
+      a.volume = Math.max(0, before - 0.08);
+      if (a.volume === before) { a.pause(); return; } /* iOS: volume is read-only */
+      a._f = setInterval(function () {
+        var v = Math.max(0, a.volume - 0.08);
+        a.volume = v;
+        if (v <= 0) { clearInterval(a._f); a.pause(); }
+      }, 70);
+    } catch (x) { try { a.pause(); } catch (y) {} }
+  }
+  playMusic(lang) {
+    /* ONE audio element for both songs: swapping its source can never play two tracks at once
+       (phones ignore volume changes, so cross-fading two elements made them overlap) */
+    try {
+      var a = document.querySelector('audio[data-bgm-one]');
+      if (!a) return;
+      var SONGS = { vi: 'assets/8602b887939e5c13bdfbbe08b68f54cd.mp4', en: 'assets/dda3df310cf87dacd5d2dc32271e3e53.mp4' };
+      var url = SONGS[lang] || SONGS.vi;
+      clearInterval(a._f);
+      try { a.pause(); } catch (y) {}
+      if (a._src !== url) { a.src = url; a._src = url; try { a.load(); } catch (y) {} }
+      try { a.currentTime = 0; } catch (y) {}   /* every language switch restarts the song */
+      a.volume = 0.7;
+      var p = a.play();
+      if (p && p.catch) p.catch(function () {});
+      this._bgmLang = lang;
+    } catch (x) {}
+  }
+  stopMusic() {
+    try {
+      var a = document.querySelector('audio[data-bgm-one]');
+      if (a) { clearInterval(a._f); a.pause(); }
+    } catch (x) {}
+  }
+  scrollToChap(i) {
+    try {
+      var hs = document.querySelector('[data-hs]');
+      if (!hs) return;
+      var cards = hs.querySelectorAll('.hs-card');
+      i = Math.max(0, Math.min(cards.length - 1, i));
+      var c = cards[i];
+      hs.scrollTo({ left: c.offsetLeft - (hs.clientWidth - c.offsetWidth) / 2, behavior: 'smooth' });
+    } catch (x) {}
+  }
+  wireHs() {
+    var self = this;
+    var hs = document.querySelector('[data-hs]');
+    if (!hs || hs._wired) return;
+    hs._wired = true;
+    var t = null;
+    var upd = function () {
+      var cards = hs.querySelectorAll('.hs-card');
+      var mid = hs.scrollLeft + hs.clientWidth / 2, best = 0, bd = 1e9;
+      for (var i = 0; i < cards.length; i++) {
+        var c = cards[i], d = Math.abs(c.offsetLeft + c.offsetWidth / 2 - mid);
+        if (d < bd) { bd = d; best = i; }
+      }
+      var cur = (self.state && typeof self.state.chap === 'number') ? self.state.chap : 0;
+      if (best !== cur) self.setState({ chap: best });
+    };
+    hs.addEventListener('scroll', function () { clearTimeout(t); t = setTimeout(upd, 60); }, { passive: true });
+    hs.addEventListener('keydown', function (e) {
+      var cur = (self.state && self.state.chap) || 0;
+      if (e.key === 'ArrowRight') { e.preventDefault(); self.scrollToChap(cur + 1); }
+      if (e.key === 'ArrowLeft') { e.preventDefault(); self.scrollToChap(cur - 1); }
+    });
+  }
+  renderVals() {
+    var self = this;
+    var s = Object.assign({ guest: '', err: false, opened: false, lb: -1, lang: 'vi', chap: 0,
+      rName: '', attend: '', count: '1', note: '', sent: false, rErr: '' }, this.state || {});
+    var t = COPY[s.lang] || COPY.vi;
+    var n = PHOTOS.length;
+    var skip = !!this.props.skipGate;
+    var opened = !!s.opened || skip;
+    var typed = String(s.guest || '').trim();
+    var guestShow = typed || (skip ? (this.props.previewGuest || 'Anh Nguyễn Văn Nam') : '');
+    var val = function (e) { return (e && e.target && typeof e.target.value === 'string') ? e.target.value : ''; };
+    var guestName = function () {
+      var cur = Object.assign({ guest: '' }, self.state || {});
+      return String(self.guestDraft != null ? self.guestDraft : (cur.guest || '')).trim();
+    };
+    var newPuzzle = function () {
+      return { tx: 0.42 + Math.random() * 0.5, ty: 3 + Math.random() * 12, sx: 0, capOk: false, capFail: false, drag: false };
+    };
+    var open = function () {
+      var name = guestName();
+      if (!name) { self.setState({ err: true }); return; }
+      self.setState(Object.assign({ guest: name, err: false, capOpen: true }, newPuzzle()));
+    };
+    var release = function () {
+      var st = self.state || {};
+      if (st.capOk) return;
+      if (Math.abs((st.sx || 0) - (st.tx || 0)) < 0.04) {
+        var name = guestName();
+        self.setState({ drag: false, sx: st.tx, capOk: true, playing: true });
+        self.playMusic(st.lang || 'vi');
+        setTimeout(function () {
+          self.setState({ capOpen: false, opened: true, rName: name });
+          try { window.scrollTo(0, 0); } catch (x) {}
+        }, 800);
+      } else {
+        self.setState({ drag: false, sx: 0, capFail: true });
+        setTimeout(function () { self.setState({ capFail: false }); }, 1400);
+      }
+    };
+    var sxv = typeof s.sx === 'number' ? s.sx : 0;
+    var txv = typeof s.tx === 'number' ? s.tx : 0.6;
+    var tyv = typeof s.ty === 'number' ? s.ty : 8;
+    var lb = typeof s.lb === 'number' ? s.lb : -1;
+    var chap = typeof s.chap === 'number' ? s.chap : 0;
+    var vals = {
+      t: t,
+      bowsOn: this.props.fallingBows !== false,
+      isVi: s.lang !== 'en', isEn: s.lang === 'en',
+      viCls: s.lang !== 'en' ? 'on' : '', enCls: s.lang === 'en' ? 'on' : '',
+      setVi: function () { if (s.lang === 'vi') return; self.setState({ lang: 'vi', rErr: '' }); if (s.playing) self.playMusic('vi'); },
+      setEn: function () { if (s.lang === 'en') return; self.setState({ lang: 'en', rErr: '' }); if (s.playing) self.playMusic('en'); },
+      playing: !!s.playing,
+      musicCls: s.playing ? 'on' : '',
+      musicLabel: s.lang === 'en' ? (s.playing ? 'Pause music' : 'Play music') : (s.playing ? 'Tắt nhạc' : 'Bật nhạc'),
+      toggleMusic: function () {
+        if (s.playing) { self.stopMusic(); self.setState({ playing: false }); }
+        else { self.playMusic(s.lang === 'en' ? 'en' : 'vi'); self.setState({ playing: true }); }
+      },
+      guest: s.guest, guestShow: guestShow, err: !!s.err,
+      gateShow: !opened, opened: opened, showDoors: !!s.opened && !skip,
+      onGuest: function (e) { var v = val(e); self.guestDraft = v; self.setState({ guest: v, err: false }); },
+      onKey: function (e) { if (e && e.key === 'Enter') { if (e.preventDefault) e.preventDefault(); open(); } },
+      openCard: open,
+      capOpen: !!s.capOpen && !opened,
+      capCls: (s.capFail ? 'shake' : '') + (s.capOk ? ' ok' : ''),
+      capMsg: s.capOk ? t.capOk : (s.capFail ? t.capFail : t.capSub),
+      animCls: s.drag ? '' : 'anim',
+      movedCls: sxv > 0.03 ? 'moved' : '',
+      holeLeft: 'calc(' + txv.toFixed(4) + ' * 78cqw)',
+      pieceLeft: 'calc(' + sxv.toFixed(4) + ' * 78cqw)',
+      capTop: tyv.toFixed(2) + 'cqw',
+      bgPos: 'calc(' + (-txv).toFixed(4) + ' * 78cqw) ' + (-tyv).toFixed(2) + 'cqw',
+      handleLeft: 'calc(' + sxv.toFixed(4) + ' * (100% - 76px))',
+      fillW: 'calc(' + sxv.toFixed(4) + ' * (100% - 76px) + 38px)',
+      capDown: function (e) {
+        var st = self.state || {};
+        var tgt = e && e.target && e.target.closest ? e.target.closest('.cap-handle') : null;
+        var track = tgt ? tgt.parentElement : document.querySelector('.cap-track');
+        if (st.capOk || !track) return;
+        var span = Math.max(1, track.getBoundingClientRect().width - 76);
+        var x0 = e.clientX, s0 = st.sx || 0;
+        try { if (tgt && tgt.setPointerCapture) tgt.setPointerCapture(e.pointerId); } catch (x) {}
+        if (e.preventDefault) e.preventDefault();
+        self.setState({ drag: true, capFail: false });
+        var mv = function (ev) { var v = s0 + (ev.clientX - x0) / span; self.setState({ sx: v < 0 ? 0 : v > 1 ? 1 : v }); };
+        var up = function () {
+          window.removeEventListener('pointermove', mv);
+          window.removeEventListener('pointerup', up);
+          window.removeEventListener('pointercancel', up);
+          release();
+        };
+        window.addEventListener('pointermove', mv);
+        window.addEventListener('pointerup', up);
+        window.addEventListener('pointercancel', up);
+      },
+      capKey: function (e) {
+        if (!e) return;
+        var st = self.state || {};
+        var v = st.sx || 0;
+        if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+          if (e.preventDefault) e.preventDefault();
+          v += (e.key === 'ArrowRight' ? 0.02 : -0.02);
+          self.setState({ sx: v < 0 ? 0 : v > 1 ? 1 : v, capFail: false });
+        } else if (e.key === 'Enter' || e.key === ' ') {
+          if (e.preventDefault) e.preventDefault();
+          self.capRelease(v);
+        } else if (e.key === 'Escape') {
+          self.setState({ capOpen: false });
+        }
+      },
+      capClose: function () { self.setState({ capOpen: false }); },
+      capRefresh: function () { self.setState(newPuzzle()); },
+      c0: chap === 0 ? 'on' : '', c1: chap === 1 ? 'on' : '', c2: chap === 2 ? 'on' : '',
+      go0: function () { self.scrollToChap(0); },
+      go1: function () { self.scrollToChap(1); },
+      go2: function () { self.scrollToChap(2); },
+      goPrev: function () { self.scrollToChap(((self.state && self.state.chap) || 0) - 1); },
+      goNext: function () { self.scrollToChap(((self.state && self.state.chap) || 0) + 1); },
+      lbOpen: lb >= 0, lbSrc: lb >= 0 ? PHOTOS[lb] : '', lbNum: lb >= 0 ? (lb + 1) + ' / ' + n : '',
+      lbClose: function () { self.setState({ lb: -1 }); },
+      lbPrev: function () { self.setState({ lb: (lb - 1 + n) % n }); },
+      lbNext: function () { self.setState({ lb: (lb + 1) % n }); },
+      rName: s.rName || guestShow,
+      onRName: function (e) { self.setState({ rName: val(e), rErr: '' }); },
+      isYes: s.attend === 'yes', isNo: s.attend === 'no',
+      yesCls: s.attend === 'yes' ? 'on' : '', noCls: s.attend === 'no' ? 'on' : '',
+      pickYes: function () { self.setState({ attend: 'yes', rErr: '' }); },
+      pickNo: function () { self.setState({ attend: 'no', rErr: '' }); },
+      count: s.count, onCount: function (e) { self.setState({ count: val(e) || '1' }); },
+      note: s.note, onNote: function (e) { self.setState({ note: val(e) }); },
+      rErr: s.rErr === 'name' ? t.errName : s.rErr === 'attend' ? t.errAttend : '',
+      hasRErr: !!s.rErr,
+      notSent: !s.sent, sent: !!s.sent,
+      thanksMsg: s.attend === 'no' ? t.thanksNo : t.thanksYes,
+      sendRsvp: function () {
+        var name = String(s.rName || guestShow || '').trim();
+        if (!name) { self.setState({ rErr: 'name' }); return; }
+        if (!s.attend) { self.setState({ rErr: 'attend' }); return; }
+        try {
+          if (typeof window.__sendRsvp === 'function') {
+            window.__sendRsvp({
+              invitedAs: typeof s.guest === 'string' ? s.guest.trim() : '',
+              name: name,
+              attend: s.attend === 'yes' ? 'Có' : 'Không',
+              guests: s.attend === 'yes' ? String(s.count || '1') : '0',
+              wishes: String(s.note || ''),
+              lang: s.lang === 'en' ? 'EN' : 'VI'
+            });
+          }
+        } catch (x) {}
+        self.setState({ sent: true, rName: name, rErr: '' });
+      }
+    };
+    for (var i = 0; i < n; i++) { (function (k) { vals['o' + k] = function () { self.setState({ lb: k }); }; })(i); }
+    return vals;
+  }
+}
+
+window.__mountDC(Component, {"fallingBows": true, "skipGate": false, "previewGuest": "Anh Nguyễn Văn Nam"});
+</script>
+</body>
+</html>
